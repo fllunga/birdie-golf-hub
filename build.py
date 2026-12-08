@@ -283,4 +283,19 @@ open(f"{OUT}/index.html", "w").write(home)
 urls = ["/", "/rules/", "/how-to/", "/gear/"] + [url_of(p) for p in PAGES] + [f"/{s}/" for s in SIMPLE]
 open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
+
+# llms.txt: plain-markdown map of the site for AI assistants and agents (llmstxt.org format)
+_sec_names = {"rules": "Rules & terms", "how-to": "How-to guides", "gear": "Gear guides"}
+_llms = ["# Birdie Golf Hub", "",
+         "> Plain-English golf help for beginners: rules, scoring terms, how-to guides, and research-based gear guides with real products, prices and pros and cons.", "",
+         "Gear scores (1 to 5) are based on published expert reviews and buyer feedback, not hands-on testing unless a page says so. Prices were checked in late 2026 at PGA TOUR Superstore and change often.", ""]
+for _sec, _name in _sec_names.items():
+    _llms.append(f"## {_name}")
+    _llms.append("")
+    for _p in [p for p in PAGES if p["sec"] == _sec]:
+        _llms.append(f"- [{_p['title']}]({DOMAIN}{url_of(_p)}): {_p['desc']}")
+    _llms.append("")
+_llms += ["## Optional", "", f"- [About Birdie Golf Hub]({DOMAIN}/about/): who runs the site and how gear is researched and scored",
+          f"- [Affiliate disclosure]({DOMAIN}/affiliate-disclosure/): how the site makes money", ""]
+open(f"{OUT}/llms.txt", "w").write("\n".join(_llms))
 print("built", sum(len(f) for _, _, f in os.walk(OUT)), "files;", sum(words(p) for p in PAGES), "words")

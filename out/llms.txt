@@ -1,0 +1,49 @@
+# Birdie Golf Hub
+
+> Plain-English golf help for beginners: rules, scoring terms, how-to guides, and research-based gear guides with real products, prices and pros and cons.
+
+Gear scores (1 to 5) are based on published expert reviews and buyer feedback, not hands-on testing unless a page says so. Prices were checked in late 2026 at PGA TOUR Superstore and change often.
+
+## Rules & terms
+
+- [Golf terms explained: the beginner's glossary](https://birdiegolfhub.com/rules/golf-terms/): Every golf term a beginner hears on day one, from par and birdie to fore, gimme and slope rating, explained in plain English.
+- [What is a golf handicap and how do you calculate it?](https://birdiegolfhub.com/rules/golf-handicap/): A golf handicap levels the playing field between golfers of different abilities. Here's how the World Handicap System works and how to get yours.
+- [What is a birdie in golf?](https://birdiegolfhub.com/rules/what-is-a-birdie/): A birdie is one stroke under par on a hole. See what that means on par 3s, 4s and 5s, where the name came from, and how beginners can make one.
+- [What is par in golf?](https://birdiegolfhub.com/rules/what-is-par/): Par is the score an expert golfer is expected to make on a hole or course. Here's how par is set, what over and under par mean, and what par is for beginners.
+- [What is a bogey in golf?](https://birdiegolfhub.com/rules/what-is-a-bogey/): A bogey is one stroke over par on a hole. Learn double and triple bogeys, why bogey golf is a great beginner target, and where the word came from.
+- [What is an eagle in golf?](https://birdiegolfhub.com/rules/what-is-an-eagle/): An eagle is two strokes under par on a single hole. Here's what it takes on each type of hole, how rare it is, and the difference from a double eagle.
+- [What is an albatross in golf?](https://birdiegolfhub.com/rules/what-is-an-albatross/): An albatross, or double eagle, is three under par on a single hole. Find out how it happens, how rare it is and the even rarer condor.
+- [What is a scratch golfer?](https://birdiegolfhub.com/rules/scratch-golfer/): A scratch golfer has a handicap of zero and can shoot par on a rated course. Here's the official definition, how good that really is, and how rare it is.
+- [Golf scramble rules explained](https://birdiegolfhub.com/rules/golf-scramble/): In a golf scramble every player hits, the team picks the best shot and everyone plays from there. Here's how it works, common variations and tips.
+- [What are the 4 majors in golf?](https://birdiegolfhub.com/rules/golf-majors/): The four men's majors are the Masters, the PGA Championship, the U.S. Open and The Open Championship. Here's when each is played and what makes it special.
+- [What is a good golf score?](https://birdiegolfhub.com/rules/good-golf-score/): What counts as a good golf score depends on your level. Here are realistic score milestones for beginners and the average recreational golfer.
+
+## How-to guides
+
+- [How to start playing golf: a complete beginner's guide](https://birdiegolfhub.com/how-to/how-to-start-playing-golf/): A step-by-step plan for starting golf as an adult: what to buy, where to practise, lessons, your first round and how to keep costs down.
+- [How long does a round of golf take?](https://birdiegolfhub.com/how-to/how-long-does-golf-take/): 18 holes of golf usually takes about 4 to 4.5 hours and 9 holes about 2 hours. Here's what affects pace of play and how to play faster.
+- [How many clubs can you carry in a golf bag?](https://birdiegolfhub.com/how-to/how-many-clubs-in-a-golf-bag/): The Rules of Golf allow a maximum of 14 clubs in your bag. Here's the penalty for carrying more, a typical 14-club setup and the best set for beginners.
+- [How to hold a golf club](https://birdiegolfhub.com/how-to/how-to-hold-a-golf-club/): A good grip is the foundation of a good swing. Here are the three main golf grips, how to set your hands step by step and how tight to hold the club.
+- [How to swing a golf club: step by step](https://birdiegolfhub.com/how-to/how-to-swing-a-golf-club/): A simple, step-by-step guide to the golf swing for beginners: setup, takeaway, backswing, downswing, impact and follow-through, with drills.
+- [How to fix a slice in golf](https://birdiegolfhub.com/how-to/how-to-fix-a-slice/): A slice is a shot that curves sharply away from you. Here's what causes it and five fixes, from grip and alignment to swing path drills.
+- [What to wear golfing](https://birdiegolfhub.com/how-to/what-to-wear-golfing/): What to wear for golf as a beginner: typical course dress codes for men and women, shoes, weather layers and what to avoid.
+
+## Gear guides
+
+- [Best golf clubs for beginners](https://birdiegolfhub.com/gear/best-golf-clubs-for-beginners/): How to choose your first golf clubs: complete sets vs half sets, which clubs you actually need, forgiving features and what to spend.
+- [Best driver for beginners](https://birdiegolfhub.com/gear/best-driver-for-beginners/): What makes a driver forgiving for beginners: loft, head size, draw bias, shaft flex and adjustability, plus what to spend.
+- [Best women's golf club sets](https://birdiegolfhub.com/gear/best-womens-golf-club-sets/): How to choose a women's golf club set: lighter shafts, shorter lengths, ladies flex, what's in the box and what to spend.
+- [Best golf clubs for seniors](https://birdiegolfhub.com/gear/best-golf-clubs-for-seniors/): Golf clubs for seniors should be lighter, more forgiving and easier to launch. Here's what to look for: shafts, hybrids, lofts and sets.
+- [Best golf balls for beginners](https://birdiegolfhub.com/gear/best-golf-balls-for-beginners/): Beginners don't need expensive tour balls. Here's why soft, two-piece, low-compression balls are best, and how much to spend.
+- [Best golf balls for seniors](https://birdiegolfhub.com/gear/best-golf-balls-for-seniors/): Golf balls for seniors and slow swing speeds: why low compression matters, what to look for and how much to spend.
+- [Best golf shoes for beginners](https://birdiegolfhub.com/gear/best-golf-shoes-for-beginners/): How to choose your first golf shoes: spikeless vs spiked, waterproofing, comfort for walking and what to spend.
+- [Best lightweight golf bags](https://birdiegolfhub.com/gear/best-lightweight-golf-bags/): How to choose a lightweight golf bag for walking: stand bags vs Sunday bags, weight, dividers, straps, pockets and price.
+- [Best golf bags for men](https://birdiegolfhub.com/gear/best-golf-bags-for-men/): How to choose a men's golf bag: stand vs cart bags, dividers, straps, storage, weight and price, with picks for walking and riding.
+- [Best golf nets for your backyard](https://birdiegolfhub.com/gear/best-golf-nets/): How to choose a golf practice net for home: size, frame type, net strength, safety, mats and what to spend.
+- [Best budget launch monitors](https://birdiegolfhub.com/gear/best-budget-launch-monitors/): What a budget golf launch monitor measures, radar vs camera units, space needed, accuracy and what you get at each price.
+- [Best budget home golf simulators](https://birdiegolfhub.com/gear/best-home-golf-simulators/): How to build a budget home golf simulator: room size, launch monitor, screen or net, projector, mat and software, with price tiers.
+
+## Optional
+
+- [About Birdie Golf Hub](https://birdiegolfhub.com/about/): who runs the site and how gear is researched and scored
+- [Affiliate disclosure](https://birdiegolfhub.com/affiliate-disclosure/): how the site makes money
