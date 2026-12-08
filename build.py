@@ -56,6 +56,7 @@ def head(title, desc, depth, canon, ld=None, search=None):
 <title>{esc(t)}</title>
 <meta name="claude:search" content="{esc(search or ('Birdie Golf Hub page: ' + desc))}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{DOMAIN}{canon}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
