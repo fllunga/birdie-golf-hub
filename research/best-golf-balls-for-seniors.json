@@ -1,0 +1,94 @@
+{
+ "slug": "best-golf-balls-for-seniors",
+ "checked": "2026-12-08",
+ "picks": [
+  {
+   "label": "Best overall",
+   "product": "Wilson DUO Soft 2025 Golf Balls",
+   "brand": "Wilson",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/duo-soft-2025-golf-balls/2000000050332.html",
+   "price": "$24.99 (or 2 for $40)",
+   "key_specs": "Two-piece low-compression ball (37 compression per Golf Monthly), high-energy core, low spin on long shots, 12 balls",
+   "our_score": 4.5,
+   "score_reason": "Reviewers single it out as ideal for seniors and slower swingers, with a very soft feel and good distance at a fair price.",
+   "buyer_rating": null,
+   "praise": [
+    "Extremely soft feel, especially off the driver.",
+    "Impressive distance for such a soft ball at slower swing speeds.",
+    "Durable cover and good value for the price."
+   ],
+   "complaints": [
+    "Not suited to faster swingers, who lose distance with it.",
+    "Limited spin and feedback around the greens."
+   ],
+   "quotes": [
+    {"text": "A ball that is ideal for seniors or slower swingers", "source": "Golf Monthly", "url": "https://www.golfmonthly.com/reviews/balls/wilson-duo-soft-2025-golf-ball-review"},
+    {"text": "Both colors were durable enough to endure a full round", "source": "Today's Golfer", "url": "https://todays-golfer.com/equipment/balls/wilson-duo-soft-2025-review"}
+   ],
+   "sources": [
+    {"name": "Golf Monthly review (2025)", "url": "https://www.golfmonthly.com/reviews/balls/wilson-duo-soft-2025-golf-ball-review"},
+    {"name": "Today's Golfer review (2025)", "url": "https://todays-golfer.com/equipment/balls/wilson-duo-soft-2025-review"}
+   ]
+  },
+  {
+   "label": "Best for visibility",
+   "product": "Srixon Soft Feel 13 Brite Golf Balls",
+   "brand": "Srixon",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/soft-feel-13-brite-golf-balls/2000000033938.html",
+   "price": "$22.99",
+   "key_specs": "Matte finish in red, orange or green; FastLayer core; soft thin cover; low compression (60 per Golf Monthly)",
+   "our_score": 4.0,
+   "score_reason": "Bright matte colors make the ball easier to follow and find, with the same soft, low-compression performance as the regular Soft Feel.",
+   "buyer_rating": null,
+   "praise": [
+    "Bright matte colors are easier to track in flight and spot on the ground.",
+    "Soft feel at impact and decent control around greens.",
+    "Good value soft ball for slower swing speeds."
+   ],
+   "complaints": [
+    "Matte finish hides the dimples and takes some getting used to.",
+    "Scuffs more easily than reviewers would like.",
+    "Spins too much for faster swingers; this is the 2023 model."
+   ],
+   "quotes": [
+    {"text": "it shone like a beacon when on the ground", "source": "Golf Monthly (Brite review)", "url": "https://www.golfmonthly.com/reviews/balls/srixon-soft-feel-brite-golf-ball-review"},
+    {"text": "Good control around the greens", "source": "Golf Monthly (2023 Soft Feel review)", "url": "https://www.golfmonthly.com/reviews/balls/srixon-soft-feel-golf-ball-2023-review"}
+   ],
+   "sources": [
+    {"name": "Golf Monthly Soft Feel 2023 review (covers the Brite matte colors)", "url": "https://www.golfmonthly.com/reviews/balls/srixon-soft-feel-golf-ball-2023-review"},
+    {"name": "Golf Monthly Soft Feel Brite review (2021 version)", "url": "https://www.golfmonthly.com/reviews/balls/srixon-soft-feel-brite-golf-ball-review"}
+   ]
+  },
+  {
+   "label": "Best for short-game feel",
+   "product": "Bridgestone e12 Contact 2023 Golf Balls",
+   "brand": "Bridgestone",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/e12-contact-2023-golf-balls/2000000035274.html",
+   "price": "$29.97 (was $34.99)",
+   "key_specs": "Three-piece ball, soft FLEXATIV cover, Contact Force dimples, mid-low compression (46 per GolfLink)",
+   "our_score": 4.0,
+   "score_reason": "A soft three-piece ball with extra spin around the greens and straight flight, though it does not stop as fast as a urethane ball.",
+   "buyer_rating": null,
+   "praise": [
+    "Noticeable extra spin and control on short shots around the green.",
+    "Flies straighter than most, keeping more drives in play.",
+    "Solid feel and softer than many balls off the putter."
+   ],
+   "complaints": [
+    "Does not hold greens as well as urethane balls on longer approaches.",
+    "Hard to shape shots because it resists curving.",
+    "Priced close to some urethane-covered alternatives."
+   ],
+   "quotes": [
+    {"text": "the extra short game spin was more apparent than the extra driver distance", "source": "Golf Monthly", "url": "https://www.golfmonthly.com/reviews/balls/bridgestone-e12-contact-2023-golf-ball-review"}
+   ],
+   "sources": [
+    {"name": "Golf Monthly review (2023)", "url": "https://www.golfmonthly.com/reviews/balls/bridgestone-e12-contact-2023-golf-ball-review"},
+    {"name": "GolfLink review", "url": "https://golflink.com/equipment/bridgestone-e12-contact-review-126232"}
+   ]
+  }
+ ]
+}

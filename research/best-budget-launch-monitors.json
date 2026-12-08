@@ -1,0 +1,99 @@
+{
+ "slug": "best-budget-launch-monitors",
+ "checked": "2026-12-08",
+ "picks": [
+  {
+   "label": "Best overall budget",
+   "product": "Garmin Approach R10 Portable Launch Monitor",
+   "brand": "Garmin",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/approach-r10-portable-launch-monitor/1136623.html",
+   "price": "$499.99",
+   "key_specs": "Portable Doppler radar, 12+ metrics incl. club/ball speed, spin, launch; 10-hr battery; phone app; E6 Connect and Awesome Golf compatible",
+   "our_score": 4.5,
+   "score_reason": "Lots of data and simulator options for the money, with alignment fussiness and short readings the main caveats.",
+   "buyer_rating": {"stars": 4.2, "count": 699, "where": "Dick's Sporting Goods", "url": "https://www.dickssportinggoods.com/p/garmin-approach-r10-golf-launch-monitor-21gmnupprchr10lnctch/21gmnupprchr10lnctch"},
+   "praise": [
+    "Huge range of data and surprisingly accurate for the price.",
+    "Works as a home simulator with free E6 Connect and Home Tee Hero.",
+    "Small, portable and easy to take to the range."
+   ],
+   "complaints": [
+    "Alignment can be fiddly, and range balls hurt accuracy.",
+    "Many metrics are calculated rather than measured; drives can read short.",
+    "Sits behind the ball, so it needs plenty of room depth indoors."
+   ],
+   "quotes": [
+    {"text": "Huge amount of data on offer", "source": "Golf Monthly", "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"},
+    {"text": "The R10, sitting behind the ball, will require a lot more room depth.", "source": "Breaking Eighty", "url": "https://breakingeighty.com/garmin-approach-r10-review"}
+   ],
+   "sources": [
+    {"name": "Golf Monthly review", "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"},
+    {"name": "Breaking Eighty review", "url": "https://breakingeighty.com/garmin-approach-r10-review"},
+    {"name": "Dick's Sporting Goods product page and reviews", "url": "https://www.dickssportinggoods.com/p/garmin-approach-r10-golf-launch-monitor-21gmnupprchr10lnctch/21gmnupprchr10lnctch"}
+   ]
+  },
+  {
+   "label": "Best for indoors",
+   "product": "Rapsodo MLM2XPro Launch Monitor w/ Titleist RPT",
+   "brand": "Rapsodo",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/mlm2xpro-launch-monitor-w%2F-titleist-rpt/2000000064814.html",
+   "price": "$899.99",
+   "key_specs": "Dual cameras plus radar, 15 metrics, 240 fps impact video, Titleist RPT balls for spin indoors; ~7.5 ft behind ball and 8 ft to net",
+   "our_score": 4.0,
+   "score_reason": "Camera-measured spin with RPT balls makes it excellent in a net, but the yearly subscription adds a lot to the real cost.",
+   "buyer_rating": null,
+   "praise": [
+    "Indoor data with the marked RPT balls is very good.",
+    "Numbers appear almost instantly and the app is easy to learn.",
+    "Adds simulated putting and a PC app over the older MLM2PRO."
+   ],
+   "complaints": [
+    "Full metrics need Core at $199.99 a year; Studios is $399.99 a year.",
+    "Spin data depends on special RPT balls.",
+    "Distances less reliable with ordinary balls, and Studios needs a gaming PC."
+   ],
+   "quotes": [
+    {"text": "Indoors with the RPT golf balls, the data is outstanding.", "source": "Plugged In Golf", "url": "https://pluggedingolf.com/rapsodo-mlm2xpro-launch-monitor-review/"},
+    {"text": "This is a real upgrade.", "source": "Breaking Eighty", "url": "https://breakingeighty.com/rapsodo-mlm2xpro-review"}
+   ],
+   "sources": [
+    {"name": "Plugged In Golf review", "url": "https://pluggedingolf.com/rapsodo-mlm2xpro-launch-monitor-review/"},
+    {"name": "Breaking Eighty review", "url": "https://breakingeighty.com/rapsodo-mlm2xpro-review"},
+    {"name": "MyGolfSpy first look", "url": "https://mygolfspy.com/news-opinion/the-new-rapsodo-mlm2x-pro-launch-monitor-isnt-perfect-but-at-899-it-doesnt-have-to-be/"}
+   ]
+  },
+  {
+   "label": "Cheapest way in",
+   "product": "Voice Caddie SC200 Plus Portable Launch Monitor",
+   "brand": "Voice Caddie (Swing Caddie)",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/sc200-plus-portable-launch-monitor/1123625001.html",
+   "price": "$279.99",
+   "key_specs": "Doppler radar: carry, swing speed, ball speed, smash factor; swing-speed mode without a ball; voice output, remote; 30-320 yd range",
+   "our_score": 4.0,
+   "score_reason": "A simple, affordable way to learn your carry distances and swing speed, though data is basic and long-club readings can wander.",
+   "buyer_rating": {"stars": 4.1, "count": 16, "where": "Golf Galaxy", "url": "https://www.golfgalaxy.com/p/voice-caddie-sc200-plus-swing-caddie-portable-launch-monitor-19vcaaswngcddsc20tch/19vcaaswngcddsc20tch"},
+   "praise": [
+    "Very easy setup: place it behind the ball and swing.",
+    "Accuracy is impressive for the price.",
+    "Practice-swing mode measures speed without hitting a ball."
+   ],
+   "complaints": [
+    "No launch angle, spin or app connection.",
+    "Some buyers find driver and long-club readings inconsistent.",
+    "Range balls and foam balls can throw off readings."
+   ],
+   "quotes": [
+    {"text": "very impressive in terms of accuracy", "source": "Plugged In Golf", "url": "https://pluggedingolf.com/swing-caddie-sc200-plus-launch-monitor-review/"},
+    {"text": "it remains one of the great values in the personal launch monitor category", "source": "Practical Golf", "url": "https://practical-golf.com/swing-caddie-sc200-plus-review"}
+   ],
+   "sources": [
+    {"name": "Plugged In Golf review", "url": "https://pluggedingolf.com/swing-caddie-sc200-plus-launch-monitor-review/"},
+    {"name": "Practical Golf review", "url": "https://practical-golf.com/swing-caddie-sc200-plus-review"},
+    {"name": "Golf Galaxy product page and reviews", "url": "https://www.golfgalaxy.com/p/voice-caddie-sc200-plus-swing-caddie-portable-launch-monitor-19vcaaswngcddsc20tch/19vcaaswngcddsc20tch"}
+   ]
+  }
+ ]
+}

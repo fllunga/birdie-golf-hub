@@ -1,0 +1,95 @@
+{
+ "slug": "best-golf-balls-for-beginners",
+ "checked": "2026-12-08",
+ "picks": [
+  {
+   "label": "Best overall",
+   "product": "Callaway Supersoft 2025 Golf Balls",
+   "brand": "Callaway",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/callaway-supersoft-2025-golf-balls/2000000049486.html",
+   "price": "$25.00",
+   "key_specs": "Two-piece distance ball, HyperElastic SoftFast core, hybrid cover, very low spin and soft feel, 12 balls",
+   "our_score": 4.5,
+   "score_reason": "Reviewers agree it is long, soft and cheap for slower and moderate swings, which describes most beginners; its only real weakness is for fast swingers.",
+   "buyer_rating": null,
+   "praise": [
+    "Launches high and produces good ball speed off the driver for moderate swing speeds.",
+    "Very low spin helps keep drives straighter for players who slice or hook.",
+    "Soft feel and decent greenside performance for a low price."
+   ],
+   "complaints": [
+    "Comes up short for fast swingers, so it suits slower players best.",
+    "Low spin means less stopping power on approach shots into greens."
+   ],
+   "quotes": [
+    {"text": "this is a great budget-friendly golf ball option", "source": "National Club Golfer", "url": "https://www.nationalclubgolfer.com/us/reviews/callaway-supersoft-golf-ball-review/"},
+    {"text": "one of the lowest-spin balls tested", "source": "MyGolfSpy", "url": "https://mygolfspy.com/buyers-guide/the-best-selling-golf-ball-of-2025-is-also-one-of-the-shortest/"}
+   ],
+   "sources": [
+    {"name": "National Club Golfer review", "url": "https://www.nationalclubgolfer.com/us/reviews/callaway-supersoft-golf-ball-review/"},
+    {"name": "MyGolfSpy test article (2025 best-seller)", "url": "https://mygolfspy.com/buyers-guide/the-best-selling-golf-ball-of-2025-is-also-one-of-the-shortest/"},
+    {"name": "Golf Monthly review (2021 version)", "url": "https://golfmonthly.com/reviews/balls/callaway-supersoft-golf-ball"}
+   ]
+  },
+  {
+   "label": "Best on a budget",
+   "product": "Callaway Warbird 2023 Golf Balls",
+   "brand": "Callaway",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/warbird-2023-golf-balls/2000000033382.html",
+   "price": "$19.99",
+   "key_specs": "Two-piece distance ball, large high-energy core, ionomer cover, HEX aerodynamics, 12 balls",
+   "our_score": 3.5,
+   "score_reason": "A cheap, durable distance ball that is fine for losing balls while learning, but it is firmer and spins less around the greens than the Supersoft.",
+   "buyer_rating": null,
+   "praise": [
+    "Very cheap way to get a proper brand-name distance ball.",
+    "Built for distance with drivers and irons, with a penetrating flight.",
+    "Can help reduce small hooks and slices off the tee."
+   ],
+   "complaints": [
+    "Little short-game spin, so chips and pitches run out more.",
+    "Firmer feel; slow swingers may be better off with a softer ball."
+   ],
+   "quotes": [
+    {"text": "one of the best balls for beginners and high handicappers", "source": "Today's Golfer", "url": "https://todays-golfer.com/equipment/balls/callaway/warbird/callaway-warbird-golf-ball-2023"},
+    {"text": "The Warbird is a budget-friendly ball designed for distance.", "source": "Golf.com", "url": "https://golf.com/?p=15515337"}
+   ],
+   "sources": [
+    {"name": "Today's Golfer review (2023)", "url": "https://todays-golfer.com/equipment/balls/callaway/warbird/callaway-warbird-golf-ball-2023"},
+    {"name": "Golf.com best Callaway golf balls", "url": "https://golf.com/?p=15515337"}
+   ]
+  },
+  {
+   "label": "Best for improving players",
+   "product": "Srixon Q-Star Tour 6 Golf Balls",
+   "brand": "Srixon",
+   "retailer": "PGA TOUR Superstore",
+   "url": "https://www.pgatoursuperstore.com/q-star-tour-6-golf-balls/2000000059510.html",
+   "price": "$39.99",
+   "key_specs": "Three-piece urethane ball, FastLayer core (74 compression per reviews), Spin Skin+ coating, for moderate swing speeds",
+   "our_score": 4.5,
+   "score_reason": "Gives tour-style wedge spin and soft feel at a mid price, making it the natural step up once a beginner starts chipping and pitching better.",
+   "buyer_rating": null,
+   "praise": [
+    "Strong wedge spin and short-game control for a non-premium price.",
+    "Stable, fairly low-spin driver flight with good distance.",
+    "Soft feel on putts and around the greens."
+   ],
+   "complaints": [
+    "Players wanting extra launch and spin off the tee may prefer something else.",
+    "Costs noticeably more than two-piece balls, painful if you still lose many."
+   ],
+   "quotes": [
+    {"text": "Excellent short game control", "source": "Golf Monthly", "url": "https://www.golfmonthly.com/reviews/balls/has-srixon-just-released-the-best-value-ball-in-golf"},
+    {"text": "Great spin with wedges", "source": "National Club Golfer", "url": "https://www.nationalclubgolfer.com/us/reviews/srixon-q-star-tour-2026-golf-ball-review/"}
+   ],
+   "sources": [
+    {"name": "Golf Monthly review (2026 Q-Star Tour)", "url": "https://www.golfmonthly.com/reviews/balls/has-srixon-just-released-the-best-value-ball-in-golf"},
+    {"name": "National Club Golfer review (2026 Q-Star Tour)", "url": "https://www.nationalclubgolfer.com/us/reviews/srixon-q-star-tour-2026-golf-ball-review/"},
+    {"name": "Golf Digest: what you need to know", "url": "https://www.golfdigest.com/story/srixon-q-star-tour-golf-balls-what-you-need-to-know"}
+   ]
+  }
+ ]
+}
