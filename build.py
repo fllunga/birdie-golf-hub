@@ -46,8 +46,8 @@ CSS = open(os.path.join(os.path.dirname(__file__), "site.css")).read()
 os.makedirs(f"{OUT}/assets"); open(f"{OUT}/assets/site.css", "w").write(CSS)
 shutil.copytree(os.path.join(os.path.dirname(__file__), "img"), f"{OUT}/img")
 
-def head(title, desc, depth, canon, ld=None, search=None):
-    t = title if title == SITE else f"{title} | {SITE}"
+def head(title, desc, depth, canon, ld=None, search=None, full=None):
+    t = full or (title if title == SITE else f"{title} | {SITE}")
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (ld or []))
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -66,7 +66,7 @@ def head(title, desc, depth, canon, ld=None, search=None):
 <meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{DOMAIN}{canon}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
+<meta property="og:title" content="{esc(t)}"><meta property="og:site_name" content="{SITE}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel(depth)}assets/site.css">
@@ -197,7 +197,7 @@ for sec, (name, blurb) in SECTIONS.items():
     items = [p for p in PAGES if p["sec"] == sec]
     items.sort(key=lambda p: p["id"])
     cards = "".join(card(p, depth) for p in items)
-    h = head(name, blurb, depth, f"/{sec}/", search=f"Birdie Golf Hub {name} section: a grid of beginner golf guides. {blurb}") + header(depth, sec) + f"""
+    h = head(name, blurb, depth, f"/{sec}/", full={"rules": "Golf Rules & Terms for Beginners | Birdie Golf Hub", "how-to": "How to Play Golf: Beginner Guides | Birdie Golf Hub", "gear": "Best Beginner Golf Gear Guides | Birdie Golf Hub"}.get(sec), search=f"Birdie Golf Hub {name} section: a grid of beginner golf guides. {blurb}") + header(depth, sec) + f"""
 <div class="band"><div class="wrap">
 <div class="crumb"><a href="../index.html">Home</a> › {esc(name)}</div>
 <h1>{esc(name)}</h1><p class="lead">{esc(blurb)}</p>
@@ -244,7 +244,7 @@ SIMPLE = {
 for slug, (title, desc, body) in SIMPLE.items():
     depth = 1
     os.makedirs(f"{OUT}/{slug}", exist_ok=True)
-    h = head(title, desc, depth, f"/{slug}/", search=f"Birdie Golf Hub {title} page. {desc}") + header(depth, "about" if slug == "about" else "") + f"""
+    h = head(title, desc, depth, f"/{slug}/", full=(SITE + ": Our Story" if title.startswith("About") else None), search=f"Birdie Golf Hub {title} page. {desc}") + header(depth, "about" if slug == "about" else "") + f"""
 <div class="band"><div class="wrap art simple">
 <div class="crumb"><a href="../index.html">Home</a> › {esc(title)}</div>
 <h1>{esc(title)}</h1>
@@ -258,8 +258,8 @@ tabs_data = [{"f": "rules" if p["sec"] == "rules" else ("howto" if p["sec"] == "
 home_faqs = [(q, a) for i in [13, 14, 12, 9, 4, 3] for q, a in P[i]["faqs"][:1]]
 home_faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in home_faqs)
 grid = "".join(f'<div data-f="{t["f"]}" {"" if i < 8 else "hidden"}>{t["h"]}</div>' for i, t in enumerate(tabs_data))
-ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": DOMAIN + "/"}]
-home = head(SITE, "Golf explained in plain English for beginners: rules, scoring, swing basics and honest gear guides.", 0, "/", ld, "Birdie Golf Hub home page, a beginner golf website with a photo hero, filterable grid of 30 guides, newsletter sign-up band, FAQ accordion and dark footer. Black, white and gold clubhouse look. Also called a golf blog or niche site.") + header(0, "home") + f"""
+ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "alternateName": "Birdie Golf", "url": DOMAIN + "/"}]
+home = head(SITE, "New to golf? Plain-English guides to the rules, scoring and swing basics, plus honest, research-led reviews of the best beginner clubs, balls and gear.", 0, "/", ld, "Birdie Golf Hub home page, a beginner golf website with a photo hero, filterable grid of 30 guides, newsletter sign-up band, FAQ accordion and dark footer. Black, white and gold clubhouse look. Also called a golf blog or niche site.", full="Birdie Golf Hub – Golf Rules, Tips & Gear for Beginners") + header(0, "home") + f"""
 <div class="hero">
 {figure('home', eager=True, root='')}
 <div class="in">
