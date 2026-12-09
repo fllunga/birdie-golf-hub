@@ -52,6 +52,13 @@ def head(title, desc, depth, canon, ld=None, search=None):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THX636DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <title>{esc(t)}</title>
 <meta name="claude:search" content="{esc(search or ('Birdie Golf Hub page: ' + desc))}">
