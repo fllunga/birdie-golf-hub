@@ -368,3 +368,19 @@ open(f"{OUT}/llms.txt", "w").write("\n".join(_llms))
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "OWNER-NOTES.md"), "w") as _f:
     _f.write("# Owner input still needed\n\nThese notes are kept out of the public site. Each one is something only the owner can add.\n\n" + "".join(f"- **{w}**: {n}\n" for w, n in OWNER_NOTES))
 print("built", sum(len(f) for _, _, f in os.walk(OUT)), "files;", sum(words(p) for p in PAGES), "words")
+
+# ---------- launch-readiness scan: never publish a site that looks unfinished ----------
+import glob as _glob, sys as _sys
+_BAD = re.compile(r'owner input|\[owner|draft|prototype|placeholder=?"?(?!Your email)|lorem|\btodo\b|\btbd\b|coming soon|before launch|example\.com|ad slot|data-proto|goes here|class="owner"|class="pimg"', re.I)
+_problems = []
+for _f in _glob.glob(f"{OUT}/**/*.html", recursive=True):
+    _t = re.sub(r"<script.*?</script>", "", open(_f).read(), flags=re.S)
+    for _m in _BAD.finditer(_t):
+        _problems.append(f"{_f[len(OUT):]}: ...{_t[max(0,_m.start()-40):_m.end()+40]}...")
+    for _h in re.findall(r'href="([^"#?]+)', _t):
+        if _h.startswith(("http", "mailto:")): continue
+        _p = (OUT + _h) if _h.startswith("/") else os.path.normpath(os.path.join(os.path.dirname(_f), _h))
+        if not os.path.exists(_p): _problems.append(f"{_f[len(OUT):]}: broken link {_h}")
+if _problems:
+    print("LAUNCH-READINESS SCAN FAILED, do not publish:\n" + "\n".join(_problems[:50])); _sys.exit(1)
+print("launch-readiness scan: clean")
