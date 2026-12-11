@@ -45,6 +45,24 @@ def inline_md(t):
 CSS = open(os.path.join(os.path.dirname(__file__), "site.css")).read()
 os.makedirs(f"{OUT}/assets"); open(f"{OUT}/assets/site.css", "w").write(CSS)
 shutil.copytree(os.path.join(os.path.dirname(__file__), "img"), f"{OUT}/img")
+for _b in os.listdir(os.path.join(os.path.dirname(__file__), "brand")):
+    shutil.copy(os.path.join(os.path.dirname(__file__), "brand", _b), f"{OUT}/{_b}")
+PUBLISHED_ISO = "2026-12-08"
+ORG_ID = DOMAIN + "/#organization"
+ORG = {"@type": "Organization", "@id": ORG_ID, "name": SITE, "url": DOMAIN + "/", "logo": {"@type": "ImageObject", "url": DOMAIN + "/logo.png", "width": 512, "height": 512}}
+ORG_REF = {"@id": ORG_ID}
+def crumbs(*items):
+    out = []
+    for i, (n, u) in enumerate(items, 1):
+        li = {"@type": "ListItem", "position": i, "name": n}
+        if u: li["item"] = DOMAIN + u
+        out.append(li)
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": out}
+OWNER_NOTES = []
+def strip_owner(h, where):
+    for m in re.findall(r'<div class="owner"><b>Owner input:</b>(.*?)</div>', h, re.S):
+        OWNER_NOTES.append((where, re.sub("<[^>]+>", "", m).strip()))
+    return re.sub(r'<div class="owner">.*?</div>\n?', "", h, flags=re.S)
 
 def head(title, desc, depth, canon, ld=None, search=None, full=None):
     t = full or (title if title == SITE else f"{title} | {SITE}")
@@ -66,6 +84,7 @@ def head(title, desc, depth, canon, ld=None, search=None, full=None):
 <meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{DOMAIN}{canon}">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="{esc(t)}"><meta property="og:site_name" content="{SITE}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -157,16 +176,19 @@ for p in PAGES:
     picks = ""
     if p["type"] == "gear":
         picks = review_block(p) or ""
-    owner = f'<div class="owner"><b>Owner input:</b> {esc(p["owner"])}</div>' if p.get("owner") else ""
-    if p["type"] == "gear" and not p.get("owner"):
-        owner = '<div class="owner"><b>Owner input:</b> add hands-on notes and your own photos once you\'ve tested products for this guide.</div>'
+    owner = ""
+    if p.get("owner"): OWNER_NOTES.append((url_of(p), p["owner"]))
+    elif p["type"] == "gear": OWNER_NOTES.append((url_of(p), "add hands-on notes and your own photos once you've tested products for this guide."))
     faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in p["faqs"])
     related = "".join(card(P[i], depth, cta=False) for i in p["related"])
     disc = '<div class="disc">We may earn a commission if you buy through links on this page, at no extra cost to you.</div>' if p["type"] == "gear" else ""
     mins = max(2, round(words(p) / 220))
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "dateModified": UPDATED_ISO, "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": DOMAIN + url_of(p)},
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "image": [f"{DOMAIN}/img/{p['slug']}.webp"], "datePublished": PUBLISHED_ISO, "dateModified": UPDATED_ISO, "inLanguage": "en-US", "author": dict(ORG), "publisher": ORG_REF, "mainEntityOfPage": {"@type": "WebPage", "@id": DOMAIN + url_of(p)}, "isPartOf": {"@id": DOMAIN + "/#website"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]},
-          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"}, {"@type": "ListItem", "position": 2, "name": sec_name, "item": f"{DOMAIN}/{p['sec']}/"}, {"@type": "ListItem", "position": 3, "name": p["title"]}]}]
+          crumbs(("Home", "/"), (sec_name, f"/{p['sec']}/"), (p["title"], None))]
+    _picks = (RES.get(p["slug"]) or {}).get("picks") or []
+    if p["type"] == "gear" and _picks:
+        ld.append({"@context": "https://schema.org", "@type": "ItemList", "name": p["title"], "numberOfItems": len(_picks), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": k["product"], "url": f"{DOMAIN}{url_of(p)}#pick-{i+1}"} for i, k in enumerate(_picks)]})
     page_html = head(p["title"], p["desc"], depth, url_of(p), ld, f"{p['title']} on Birdie Golf Hub, a beginner golf website. {p['desc']}") + header(depth, p["sec"]) + f"""
 <div class="band"><div class="wrap layout">
 <article class="art">
@@ -197,10 +219,13 @@ for sec, (name, blurb) in SECTIONS.items():
     items = [p for p in PAGES if p["sec"] == sec]
     items.sort(key=lambda p: p["id"])
     cards = "".join(card(p, depth) for p in items)
-    h = head(name, blurb, depth, f"/{sec}/", full={"rules": "Golf Rules & Terms for Beginners | Birdie Golf Hub", "how-to": "How to Play Golf: Beginner Guides | Birdie Golf Hub", "gear": "Best Beginner Golf Gear Guides | Birdie Golf Hub"}.get(sec), search=f"Birdie Golf Hub {name} section: a grid of beginner golf guides. {blurb}") + header(depth, sec) + f"""
+    hub_ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "description": blurb, "url": f"{DOMAIN}/{sec}/", "isPartOf": {"@id": DOMAIN + "/#website"}, "publisher": ORG_REF,
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": DOMAIN + url_of(q), "name": q["title"]} for i, q in enumerate(items)]}},
+              crumbs(("Home", "/"), (name, None))]
+    h = head(name, blurb, depth, f"/{sec}/", hub_ld, full={"rules": "Golf Rules & Terms for Beginners | Birdie Golf Hub", "how-to": "How to Play Golf: Beginner Guides | Birdie Golf Hub", "gear": "Best Beginner Golf Gear Guides | Birdie Golf Hub"}.get(sec), search=f"Birdie Golf Hub {name} section: a grid of beginner golf guides. {blurb}") + header(depth, sec) + f"""
 <div class="band"><div class="wrap">
 <div class="crumb"><a href="../index.html">Home</a> › {esc(name)}</div>
-<h1>{esc(name)}</h1><p class="lead">{esc(blurb)}</p>
+<h1>{esc({"rules": "Golf rules & terms for beginners", "how-to": "How to play golf: beginner guides", "gear": "Best beginner golf gear guides"}[sec])}</h1><p class="lead">{esc(blurb)}</p>
 <div class="grid4">{cards}</div>
 </div></div>""" + footer(depth)
     open(f"{OUT}/{sec}/index.html", "w").write(h)
@@ -244,7 +269,10 @@ SIMPLE = {
 for slug, (title, desc, body) in SIMPLE.items():
     depth = 1
     os.makedirs(f"{OUT}/{slug}", exist_ok=True)
-    h = head(title, desc, depth, f"/{slug}/", full=(SITE + ": Our Story" if title.startswith("About") else None), search=f"Birdie Golf Hub {title} page. {desc}") + header(depth, "about" if slug == "about" else "") + f"""
+    body = strip_owner(body, f"/{slug}/")
+    ptype = {"about": "AboutPage", "contact": "ContactPage"}.get(slug, "WebPage")
+    s_ld = [{"@context": "https://schema.org", "@type": ptype, "name": title, "description": desc, "url": f"{DOMAIN}/{slug}/", "isPartOf": {"@id": DOMAIN + "/#website"}, "publisher": ORG_REF}, crumbs(("Home", "/"), (title, None))]
+    h = head(title, desc, depth, f"/{slug}/", s_ld, full=(SITE + ": Our Story" if title.startswith("About") else None), search=f"Birdie Golf Hub {title} page. {desc}") + header(depth, "about" if slug == "about" else "") + f"""
 <div class="band"><div class="wrap art simple">
 <div class="crumb"><a href="../index.html">Home</a> › {esc(title)}</div>
 <h1>{esc(title)}</h1>
@@ -258,7 +286,7 @@ tabs_data = [{"f": "rules" if p["sec"] == "rules" else ("howto" if p["sec"] == "
 home_faqs = [(q, a) for i in [13, 14, 12, 9, 4, 3] for q, a in P[i]["faqs"][:1]]
 home_faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in home_faqs)
 grid = "".join(f'<div data-f="{t["f"]}" {"" if i < 8 else "hidden"}>{t["h"]}</div>' for i, t in enumerate(tabs_data))
-ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "alternateName": "Birdie Golf", "url": DOMAIN + "/"}]
+ld = [{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": DOMAIN + "/#website", "name": SITE, "alternateName": "Birdie Golf", "url": DOMAIN + "/", "inLanguage": "en-US", "publisher": ORG_REF}, ORG]}]
 home = head(SITE, "New to golf? Plain-English guides to the rules, scoring and swing basics, plus honest, research-led reviews of the best beginner clubs, balls and gear.", 0, "/", ld, "Birdie Golf Hub home page, a beginner golf website with a photo hero, filterable grid of 30 guides, newsletter sign-up band, FAQ accordion and dark footer. Black, white and gold clubhouse look. Also called a golf blog or niche site.", full="Birdie Golf Hub – Golf Rules, Tips & Gear for Beginners") + header(0, "home") + f"""
 <div class="hero">
 {figure('home', eager=True, root='')}
@@ -306,4 +334,6 @@ for _sec, _name in _sec_names.items():
 _llms += ["## Optional", "", f"- [About Birdie Golf Hub]({DOMAIN}/about/): who runs the site and how gear is researched and scored",
           f"- [Affiliate disclosure]({DOMAIN}/affiliate-disclosure/): how the site makes money", ""]
 open(f"{OUT}/llms.txt", "w").write("\n".join(_llms))
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "OWNER-NOTES.md"), "w") as _f:
+    _f.write("# Owner input still needed\n\nThese notes are kept out of the public site. Each one is something only the owner can add.\n\n" + "".join(f"- **{w}**: {n}\n" for w, n in OWNER_NOTES))
 print("built", sum(len(f) for _, _, f in os.walk(OUT)), "files;", sum(words(p) for p in PAGES), "words")
