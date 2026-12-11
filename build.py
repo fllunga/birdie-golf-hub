@@ -48,6 +48,10 @@ shutil.copytree(os.path.join(os.path.dirname(__file__), "img"), f"{OUT}/img")
 for _b in os.listdir(os.path.join(os.path.dirname(__file__), "brand")):
     shutil.copy(os.path.join(os.path.dirname(__file__), "brand", _b), f"{OUT}/{_b}")
 PUBLISHED_ISO = "2026-12-08"
+ADS_ENABLED = False  # turn on only once AdSense approves the site
+CONTACT_EMAIL = "hello@birdiegolfhub.com"
+def ad(cls, label, style=""):
+    return f'<div class="{cls}"{style}></div>' if ADS_ENABLED else ""
 ORG_ID = DOMAIN + "/#organization"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": SITE, "url": DOMAIN + "/", "logo": {"@type": "ImageObject", "url": DOMAIN + "/logo.png", "width": 512, "height": 512}}
 ORG_REF = {"@id": ORG_ID}
@@ -98,8 +102,7 @@ def header(depth, active):
     r = rel(depth)
     nav = [("home", "Home", "index.html"), ("rules", "Rules & terms", "rules/index.html"), ("how-to", "How-to", "how-to/index.html"), ("gear", "Gear guides", "gear/index.html"), ("about", "About", "about/index.html")]
     links = "".join(f'<a href="{r}{h}"{" aria-current=\"page\"" if k == active else ""}>{n}</a>' for k, n, h in nav)
-    return f"""<div class="promo">New: the free beginner's scorecard cheat sheet <a href="{r}index.html#lead">Get it free</a></div>
-<header class="top"><div class="wrap">
+    return f"""<header class="top"><div class="wrap">
 <a class="logo" href="{r}index.html">Birdie Golf <span>Hub</span></a>
 <nav class="nav">{links}</nav>
 </div></header>
@@ -115,9 +118,8 @@ def footer(depth):
 <div><b>Learn</b><a href="{r}rules/index.html">Rules &amp; terms</a><a href="{r}how-to/index.html">How-to guides</a><a href="{r}rules/golf-terms/index.html">Golf glossary</a></div>
 <div><b>Gear</b><a href="{r}gear/index.html">All gear guides</a><a href="{r}gear/best-golf-clubs-for-beginners/index.html">Clubs for beginners</a><a href="{r}gear/best-lightweight-golf-bags/index.html">Lightweight bags</a></div>
 <div><b>Site</b><a href="{r}about/index.html">About</a><a href="{r}affiliate-disclosure/index.html">Affiliate disclosure</a><a href="{r}privacy-policy/index.html">Privacy policy</a><a href="{r}contact/index.html">Contact</a></div>
-<div class="legal">© 2026 Birdie Golf Hub · Photos from Unsplash, credited on each page · Prototype: ad slots are placeholders.</div>
+<div class="legal">© 2026 Birdie Golf Hub · Photos from Unsplash, credited on each page</div>
 </div></footer>
-<script>{{document.querySelectorAll('form[data-proto]').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent="Prototype: sign-up isn't connected yet.";}}))}}</script>
 </body></html>"""
 
 def card(p, depth, cta=True):
@@ -146,7 +148,7 @@ def review_block(p):
         btn = f'<a class="pill" href="{esc(k["url"])}" rel="nofollow noopener">Check price at {esc(retailer)}</a>' if k.get("url") else ""
         pro = "".join(f"<li>{esc(x)}</li>" for x in k.get("praise") or [])
         con = "".join(f"<li>{esc(x)}</li>" for x in k.get("complaints") or [])
-        cards.append(f"""<article class="rv" id="{a}"><div class="pimg">Product photo from {esc(retailer)} goes here once our affiliate product feed is connected</div><div>
+        cards.append(f"""<article class="rv nopic" id="{a}"><div>
 <span class="tag">{esc(k['label'])}</span><h3>{esc(k['product'])}</h3><p class="spec">{esc(k.get('key_specs') or '')}</p>
 <div class="score">{stars(sc)}<b>{sc}/5</b><span>Our score</span>{brh}</div>
 <p>{esc(k.get('score_reason') or '')}</p>
@@ -157,7 +159,7 @@ def review_block(p):
     return f"""<h2>Our picks at a glance</h2>
 <div class="how"><p><b>How we score:</b> each product gets a 1 to 5 score for beginners, based on what expert reviewers and buyers report, value for money, and how serious the common complaints are. We haven't tested these hands-on yet. When we do, we'll add our own notes and photos and say so on this page.</p></div>
 <div class="scroll"><table class="cmp"><thead><tr><th>Product</th><th>Best for</th><th>Our score</th><th>Price</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-{''.join(cards)}<div class="ad">Ad slot · in-content 728×90</div>"""
+{''.join(cards)}""" + ad("ad", "in-content 728x90")
 
 def words(p):
     t = p["answer"] + p["body"] + " ".join(a for q, a in p["faqs"])
@@ -171,7 +173,7 @@ for p in PAGES:
     # insert in-content ad after the 2nd H2
     parts = body_html.split("<h2>")
     if len(parts) > 3:
-        parts[2] = parts[2] + '<div class="ad">Ad slot · in-content 336×280</div>'
+        parts[2] = parts[2] + ad("ad", "in-content 336x280")
     body_html = "<h2>".join(parts)
     picks = ""
     if p["type"] == "gear":
@@ -204,8 +206,8 @@ for p in PAGES:
 <section class="faq"><h2>Frequently asked questions</h2>{faq_html}</section>
 </article>
 <aside class="side">
-<div class="ad tall">Ad slot · sidebar 300×600</div>
-<div class="box"><span class="k">Free download</span><h3>Beginner's scorecard cheat sheet</h3><p>Every scoring term on one printable card.</p><a class="pill" href="../../index.html#lead">Get it free</a></div>
+{ad("ad tall", "sidebar 300x600")}
+<div class="box"><span class="k">New to golf?</span><h3>Start here</h3><p>The five guides every beginner should read first.</p><ul class="start"><li><a href="../../how-to/how-to-start-playing-golf/index.html">How to start playing golf</a></li><li><a href="../../rules/golf-terms/index.html">Golf terms explained</a></li><li><a href="../../rules/what-is-par/index.html">What is par?</a></li><li><a href="../../how-to/how-to-swing-a-golf-club/index.html">How to swing a golf club</a></li><li><a href="../../gear/best-golf-clubs-for-beginners/index.html">Best golf clubs for beginners</a></li></ul></div>
 </aside>
 </div></div>
 <section class="band alt"><div class="wrap"><h2>Keep reading</h2><div class="grid4">{related}</div></div></section>
@@ -249,22 +251,51 @@ SIMPLE = {
 <p>For every gear guide we compare expert reviews and buyer feedback, check current prices at our retail partner, and give each product a 1 to 5 score for beginners. We show what people like and what they complain about, and we link to our sources. When we've tested a product ourselves, we say so on the page. No brand pays to be ranked.</p>
 <h2>How we make money</h2>
 <p>This site is free to read. We earn from display ads and from affiliate links: if you buy through a link, we may earn a commission at no extra cost to you. <a href="../affiliate-disclosure/index.html">Read our affiliate disclosure</a>.</p>"""),
- "affiliate-disclosure": ("Affiliate disclosure", "How Birdie Golf Hub earns money from affiliate links.", """
-<p>Birdie Golf Hub participates in affiliate programs, which means we may earn a commission when you buy a product through links on our site, at no extra cost to you.</p>
-<p>We plan to partner with golf retailers such as PGA TOUR Superstore and Global Golf. Until those programs approve us, retailer links on this site are ordinary links that earn us nothing. When that changes, this page will list each program.</p>
-<p>Commissions never decide which products we recommend or how we score them. Our scores come from published expert reviews and buyer feedback, and we show the negatives as well as the positives.</p>
-<div class="owner"><b>Owner input:</b> list each affiliate program you join here once approved.</div>"""),
- "privacy-policy": ("Privacy policy", "How Birdie Golf Hub collects and uses information, including cookies used for advertising and analytics.", """
-<div class="owner"><b>Owner input:</b> this is a starting draft. Have it checked against the laws that apply to you and your readers (for example GDPR, CCPA and POPIA) before launch, and add your contact details.</div>
-<h2>Information we collect</h2><p>We collect the email address you give us if you sign up for our newsletter or downloads, and standard analytics data such as pages visited, device type and approximate location.</p>
-<h2>Cookies and advertising</h2><p>We use cookies for analytics and advertising. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits. You can opt out of personalized advertising in Google's Ads Settings.</p>
-<h2>Affiliate links</h2><p>When you click an affiliate link, the retailer may set a cookie to track the referral. See our <a href="../affiliate-disclosure/index.html">affiliate disclosure</a>.</p>
-<h2>Your choices</h2><p>You can unsubscribe from emails at any time and control cookies through your browser settings.</p>
-<h2>Contact</h2><p>Questions about this policy: see our <a href="../contact/index.html">contact page</a>.</p>"""),
- "contact": ("Contact", "Get in touch with Birdie Golf Hub.", """
-<p>Have a question, a correction or a gear suggestion? We'd love to hear from you.</p>
-<div class="owner"><b>Owner input:</b> add your contact email address here (for example hello@birdiegolfhub.com once your domain email is set up).</div>
-<form data-proto class="cform"><label for="cname">Name</label><input id="cname" required><label for="cemail">Email</label><input id="cemail" type="email" required><label for="cmsg">Message</label><textarea id="cmsg" rows="5" required></textarea><button class="pill" type="submit">Send message</button><span class="msg" aria-live="polite"></span></form>"""),
+ "affiliate-disclosure": ("Affiliate disclosure", "How Birdie Golf Hub earns money from affiliate links, and how we keep our recommendations independent.", """
+<p class="answer">Some links on Birdie Golf Hub are affiliate links. If you click one and buy something, we may earn a small commission at no extra cost to you.</p>
+<h2>How affiliate links work</h2>
+<p>When a gear guide links to a retailer such as PGA TOUR Superstore or Global Golf, that link may carry a tracking code. If you buy after clicking it, the retailer may pay us a share of the sale. The price you pay is the same either way.</p>
+<h2>How we keep recommendations independent</h2>
+<ul><li>Commissions never decide which products we include or how we score them.</li><li>Our scores come from published expert reviews, buyer feedback and value for money, and we show the common complaints as well as the praise.</li><li>We say clearly when a score is based on research rather than our own hands-on testing.</li><li>We update prices and picks when products change.</li></ul>
+<h2>Display advertising</h2>
+<p>We may also show display ads, for example through Google AdSense. Advertisers have no say over what we write. See our <a href="../privacy-policy/index.html">privacy policy</a> for how ads use cookies.</p>
+<h2>Questions</h2>
+<p>If you have a question about a recommendation or a link, email us at <a href="mailto:""" + CONTACT_EMAIL + """">""" + CONTACT_EMAIL + """</a>.</p>"""),
+ "privacy-policy": ("Privacy policy", "How Birdie Golf Hub collects, uses and protects information, including the cookies used for analytics, advertising and affiliate links.", """
+<p class="answer">Birdie Golf Hub collects as little personal information as possible. This page explains what we collect, why, who we share it with and the choices you have.</p>
+<p><i>Last updated: 11 December 2026</i></p>
+<h2>Who we are</h2>
+<p>Birdie Golf Hub (birdiegolfhub.com) publishes guides for beginner golfers. For any privacy question, contact us at <a href="mailto:""" + CONTACT_EMAIL + """">""" + CONTACT_EMAIL + """</a>.</p>
+<h2>Information we collect</h2>
+<ul><li><b>Information you send us.</b> If you email us, we receive your email address and whatever you include in your message.</li><li><b>Usage information.</b> When you visit the site, our analytics tools record things like the pages you view, how long you stay, the site that referred you, your browser and device type, and your approximate location (country or city, based on your IP address).</li><li><b>Technical and security information.</b> Our hosting and security provider, Cloudflare, processes your IP address and request details to deliver the site, keep it fast and protect it from attacks.</li></ul>
+<p>We don't ask for, and don't knowingly collect, sensitive information such as payment details or government ID numbers.</p>
+<h2>How we use information</h2>
+<ul><li>To run, secure and improve the site.</li><li>To understand which guides are useful, so we can write better ones.</li><li>To reply when you contact us.</li><li>To show ads and track affiliate referrals, as described below.</li></ul>
+<p>We don't sell your personal information.</p>
+<h2>Cookies and similar technologies</h2>
+<p><b>Analytics.</b> We use Google Analytics, loaded through Google Tag Manager, to measure how the site is used. Google Analytics sets cookies and processes usage information on our behalf. You can learn how Google uses this data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>, and you can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out browser add-on</a>.</p>
+<p><b>Advertising.</b> We may show ads served by Google AdSense and its partners. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this site and other sites on the internet. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google's Ads Settings</a>, and opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>.</p>
+<p><b>Affiliate links.</b> When you click a link to a retailer, the retailer or its affiliate network may set a cookie to record that you came from our site. See our <a href="../affiliate-disclosure/index.html">affiliate disclosure</a>.</p>
+<p>You can block or delete cookies in your browser settings. Some features may not work as well without them.</p>
+<h2>Who we share information with</h2>
+<p>We share information only with service providers that help us run the site: Cloudflare (hosting and security) and Google (analytics and advertising). They process it under their own privacy policies and data protection terms. We may also disclose information if the law requires it.</p>
+<h2>International transfers</h2>
+<p>Our service providers may process information in countries other than yours, including the United States. Where required, they use recognised safeguards such as standard contractual clauses.</p>
+<h2>How long we keep information</h2>
+<p>We keep emails only as long as we need them to deal with your message. Analytics data is kept according to the retention settings in Google Analytics, which we set to the shortest practical period.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, including under South Africa's Protection of Personal Information Act (POPIA), the EU and UK GDPR, and US state laws such as the California Consumer Privacy Act, you may have the right to:</p>
+<ul><li>ask what personal information we hold about you and get a copy;</li><li>ask us to correct or delete it;</li><li>object to or restrict how we use it, including for personalised advertising;</li><li>withdraw consent where we rely on it;</li><li>complain to your data protection authority (in South Africa, the Information Regulator).</li></ul>
+<p>To make a request, email <a href="mailto:""" + CONTACT_EMAIL + """">""" + CONTACT_EMAIL + """</a>. We will reply within 30 days.</p>
+<h2>Children</h2>
+<p>This site is meant for adults and isn't directed at children under 16. We don't knowingly collect personal information from children. If you believe a child has sent us information, contact us and we will delete it.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy when our tools or the law change. The date at the top shows when it was last updated.</p>"""),
+ "contact": ("Contact", "How to contact Birdie Golf Hub with questions, corrections, gear suggestions or partnership enquiries.", """
+<p class="answer">The best way to reach us is by email: <a href="mailto:""" + CONTACT_EMAIL + """">""" + CONTACT_EMAIL + """</a>. We usually reply within two working days.</p>
+<h2>What to get in touch about</h2>
+<ul><li><b>Questions about the game.</b> Stuck on a rule or a term? Ask, and we may turn the answer into a guide.</li><li><b>Corrections.</b> If something on the site is wrong or out of date, tell us the page and we will fix it.</li><li><b>Gear suggestions.</b> Products you think beginners should know about.</li><li><b>Partnerships.</b> Golf brands, retailers, coaches and clubs interested in working together.</li><li><b>Privacy requests.</b> See our <a href="../privacy-policy/index.html">privacy policy</a>.</li></ul>
+<p>We don't accept payment for reviews or rankings.</p>"""),
 }
 for slug, (title, desc, body) in SIMPLE.items():
     depth = 1
@@ -300,10 +331,10 @@ home = head(SITE, "New to golf? Plain-English guides to the rules, scoring and s
 <div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="all" aria-selected="true">Popular</button><button role="tab" data-t="rules" aria-selected="false">Rules &amp; terms</button><button role="tab" data-t="howto" aria-selected="false">How-to</button><button role="tab" data-t="gear" aria-selected="false">Gear</button></div>
 <div class="grid4" id="grid">{grid}</div>
 </div></div>
-<div class="ad" style="margin:0 max(5vw,16px) 8px">Ad slot · leaderboard 728×90 (responsive on mobile)</div>
-<section class="band lead" id="lead"><div class="wrap">
-<div><h2>Free beginner's scorecard cheat sheet</h2><p>Every scoring term on one printable card. Keep it in your bag.</p></div>
-<form data-proto><input type="email" required placeholder="Your email address" aria-label="Email address"><button type="submit">Send it to me</button><span class="msg" aria-live="polite"></span></form>
+{ad("ad", "leaderboard 728x90", ' style="margin:0 max(5vw,16px) 8px"')}
+<section class="band lead"><div class="wrap">
+<div><h2>New to golf? Start with these three guides</h2><p>Learn how the game works, how to swing, and which clubs to buy first.</p></div>
+<div class="startbtns"><a class="pill light" href="how-to/how-to-start-playing-golf/index.html">How to start playing golf</a><a class="pill light" href="rules/golf-terms/index.html">Golf terms explained</a><a class="pill light" href="gear/best-golf-clubs-for-beginners/index.html">Best clubs for beginners</a></div>
 </div></section>
 <div class="band"><div class="wrap about">
 {figure('about', root='')}

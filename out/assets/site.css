@@ -174,3 +174,7 @@ figure.ph figcaption a{color:#ffffff}
 .hubimg{aspect-ratio:21/8;margin:8px 0 28px;border-radius:8px}
 /* ad slots hidden until the site qualifies for ads; delete this line to show them */
 .ad{display:none!important}
+.rv.nopic{grid-template-columns:minmax(0,1fr)}
+.box ul.start{margin:8px 0 0;padding-left:18px;font-size:15px}
+.box ul.start li{margin:6px 0}
+.startbtns{display:flex;flex-wrap:wrap;gap:10px}
