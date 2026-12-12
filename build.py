@@ -4,7 +4,7 @@ import markdown
 from content_rules import PAGES
 import content_howto, content_gear  # noqa: registers pages
 import glob
-from photos import figure, P as PHOTOS
+from photos import figure, P as PHOTOS, abs_src
 RES = {}
 for _f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research', '*.json')):
     try:
@@ -22,7 +22,7 @@ SECTIONS = {"rules": ("Rules & terms", "Scoring, rules and golf language explain
             "how-to": ("How-to", "Your first steps in golf: starting out, swing basics, etiquette and your first round."),
             "gear": ("Gear guides", "Honest buying guides for beginner-friendly clubs, balls, bags, shoes and practice gear.")}
 P = {p["id"]: p for p in PAGES}
-assert len(P) == 30, len(P)
+assert len(P) == len(PAGES), len(P)
 
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT)
@@ -166,7 +166,9 @@ def words(p):
     return len(re.findall(r"\w+", t))
 
 # ---------- article / gear pages ----------
+import datetime as _dt
 for p in PAGES:
+    pdate_h = _dt.date.fromisoformat(p["date"]).strftime("%b %-d, %Y") if p.get("date") else UPDATED
     depth = 2
     sec_name = SECTIONS[p["sec"]][0]
     body_html = render_md(p["body"])
@@ -185,7 +187,7 @@ for p in PAGES:
     related = "".join(card(P[i], depth, cta=False) for i in p["related"])
     disc = '<div class="disc">We may earn a commission if you buy through links on this page, at no extra cost to you.</div>' if p["type"] == "gear" else ""
     mins = max(2, round(words(p) / 220))
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "image": [f"{DOMAIN}/img/{p['slug']}.webp"], "datePublished": PUBLISHED_ISO, "dateModified": UPDATED_ISO, "inLanguage": "en-US", "author": dict(ORG), "publisher": ORG_REF, "mainEntityOfPage": {"@type": "WebPage", "@id": DOMAIN + url_of(p)}, "isPartOf": {"@id": DOMAIN + "/#website"}},
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "image": [abs_src(p["slug"], DOMAIN)], "datePublished": p.get("date", PUBLISHED_ISO), "dateModified": p.get("date", UPDATED_ISO), "inLanguage": "en-US", "author": dict(ORG), "publisher": ORG_REF, "mainEntityOfPage": {"@type": "WebPage", "@id": DOMAIN + url_of(p)}, "isPartOf": {"@id": DOMAIN + "/#website"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]},
           crumbs(("Home", "/"), (sec_name, f"/{p['sec']}/"), (p["title"], None))]
     _picks = (RES.get(p["slug"]) or {}).get("picks") or []
@@ -196,7 +198,7 @@ for p in PAGES:
 <article class="art">
 <div class="crumb"><a href="../../index.html">Home</a> › <a href="../index.html">{esc(sec_name)}</a> › {esc(p['title'])}</div>
 <h1>{esc(p['title'])}</h1>
-<div class="meta"><span>By the Birdie Golf Hub team</span><span>Updated {UPDATED}</span><span>{mins} min read</span></div>
+<div class="meta"><span>By the Birdie Golf Hub team</span><span>Updated {pdate_h}</span><span>{mins} min read</span></div>
 {disc}
 <p class="answer">{inline_md(p['answer'])}</p>
 {figure(p['slug'], 'ph hero-ph', eager=True, root='../../')}
@@ -318,7 +320,7 @@ home_faqs = [(q, a) for i in [13, 14, 12, 9, 4, 3] for q, a in P[i]["faqs"][:1]]
 home_faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in home_faqs)
 grid = "".join(f'<div data-f="{t["f"]}" {"" if i < 8 else "hidden"}>{t["h"]}</div>' for i, t in enumerate(tabs_data))
 ld = [{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": DOMAIN + "/#website", "name": SITE, "alternateName": "Birdie Golf", "url": DOMAIN + "/", "inLanguage": "en-US", "publisher": ORG_REF}, ORG]}]
-home = head(SITE, "New to golf? Plain-English guides to the rules, scoring and swing basics, plus honest, research-led reviews of the best beginner clubs, balls and gear.", 0, "/", ld, "Birdie Golf Hub home page, a beginner golf website with a photo hero, filterable grid of 30 guides, newsletter sign-up band, FAQ accordion and dark footer. Black, white and gold clubhouse look. Also called a golf blog or niche site.", full="Birdie Golf Hub – Golf Rules, Tips & Gear for Beginners") + header(0, "home") + f"""
+home = head(SITE, "New to golf? Plain-English guides to the rules, scoring and swing basics, plus honest, research-led reviews of the best beginner clubs, balls and gear.", 0, "/", ld, "Birdie Golf Hub home page, a beginner golf website with a photo hero, filterable grid of beginner guides, start-here band, FAQ accordion and dark footer. Black, white and gold clubhouse look. Also called a golf blog or niche site.", full="Birdie Golf Hub – Golf Rules, Tips & Gear for Beginners") + header(0, "home") + f"""
 <div class="hero">
 {figure('home', eager=True, root='')}
 <div class="in">
@@ -348,7 +350,9 @@ open(f"{OUT}/index.html", "w").write(home)
 
 # ---------- sitemap + robots ----------
 urls = ["/", "/rules/", "/how-to/", "/gear/"] + [url_of(p) for p in PAGES] + [f"/{s}/" for s in SIMPLE]
-open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+_LM = {url_of(q): q["date"] for q in PAGES if q.get("date")}
+_LM.update({"/": max(_LM.values(), default=UPDATED_ISO), "/how-to/": max(_LM.values(), default=UPDATED_ISO)})
+open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{_LM.get(u, UPDATED_ISO)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 
 # llms.txt: plain-markdown map of the site for AI assistants and agents (llmstxt.org format)

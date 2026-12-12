@@ -35,6 +35,9 @@ P = {
  "best-golf-bags-for-men":        ("dKyxz8eozlE","photo-1664991307596-44cb359c0bea","Golf bag strapped to a cart","Reiley Costa","reileycosta","#7a7a6a"),
  "best-golf-nets":                ("1oZamY4tkbw","photo-1656799273164-3e499b47cded","Club and balls on a driving range","Daniel Stenholm","danielstenholm","#7a8c6a"),
  "best-budget-launch-monitors":   ("V04Gm2rxfEw","photo-1763114696334-6efac2769d6b","Indoor chipping setup with a launch monitor","Chiputt Golf","chiputt_golf","#597326"),
+ "how-to-stop-topping-the-golf-ball": ("-i1lcihh6Kw","photo-1684153513355-61b19adf9b2e","Golfer hitting an iron shot from the fairway","chris robert","chris_robert","#7a8c7a"),
+ "how-to-practice-golf-at-home":      ("ALIMs7YpmkI","photo-1762951359246-04032fbbbf55","Golfer practising chip shots on a mat at home","Chiputt Golf","chiputt_golf","#8c8c7a"),
+ "golf-etiquette-for-beginners":      ("nC-oBDVgpRM","photo-1654227524520-ee523cd29391","Four golfers on a green watching a putt","Brandon Williams","webpixum","#6a8a40"),
  "best-home-golf-simulators":     ("-oMufmc5JjI","photo-1763032859297-6f245877e074","Indoor practice mat set up at home","Chiputt Golf","chiputt_golf","#6a6a5a"),
 }
 UTM = "?utm_source=birdie_golf_hub&utm_medium=referral"
@@ -47,10 +50,20 @@ def credit_html(key):
     return (f'Photo by <a href="https://unsplash.com/@{user}{UTM}" rel="noopener">{name}</a> on '
             f'<a href="https://unsplash.com/{UTM}" rel="noopener">Unsplash</a>')
 
+import os as _os
+_IMG = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "img")
+def src(key, w=1200, root=""):
+    """Self-hosted WebP when we have it, otherwise hotlink Unsplash (as their API terms ask)."""
+    f = f"{key}{'-sm' if w <= 600 else ''}.webp"
+    return f"{root}img/{f}" if _os.path.exists(_os.path.join(_IMG, f)) else url(key, w)
+def abs_src(key, domain):
+    s = src(key)
+    return s if s.startswith("http") else f"{domain}/{s}"
+
 def figure(key, cls="ph", w=1200, eager=False, cap=True, root=""):
     pid, img, alt, name, user, col = P[key]
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (f'<figure class="{cls}" style="background:{col}">'
-            f'<img src="{root}img/{key}{"-sm" if w <= 600 else ""}.webp" alt="{alt}" width="1200" height="800" {load} decoding="async" '
+            f'<img src="{src(key, w, root)}" alt="{alt}" width="1200" height="800" {load} decoding="async" '
             f'onerror="this.remove()">'
             + (f'<figcaption>{credit_html(key)}</figcaption>' if cap else '') + '</figure>')

@@ -418,6 +418,10 @@ Cheap, thin mats hurt your wrists and hide fat shots. Look for a mat that lets y
 ## Get more from your practice
 
 Pair your net with a [launch monitor](../best-budget-launch-monitors/index.html) to see distance and ball data, or build it into a [home golf simulator](../best-home-golf-simulators/index.html). For what to practise, see [how to swing a golf club](../../how-to/how-to-swing-a-golf-club/index.html).
+
+## Make the most of your net
+
+A net is only as useful as the practice you do with it. Our guide to [how to practice golf at home](../../how-to/how-to-practice-golf-at-home/index.html) has drills, space checks and a weekly plan.
 """,
  faqs=[("What size golf net do I need?","Around 10 ft wide and 7 ft high suits most backyards. Bigger is safer if you have room."),
        ("Can you hit a driver into a golf net?","Yes, into a sturdy cage net with good netting and side barriers."),
