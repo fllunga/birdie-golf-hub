@@ -88,7 +88,7 @@ def head(title, desc, depth, canon, ld=None, search=None, full=None):
 <meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{DOMAIN}{canon}">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#111111">
 <meta property="og:title" content="{esc(t)}"><meta property="og:site_name" content="{SITE}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -381,6 +381,17 @@ for _f in _glob.glob(f"{OUT}/**/*.html", recursive=True):
         if _h.startswith(("http", "mailto:")): continue
         _p = (OUT + _h) if _h.startswith("/") else os.path.normpath(os.path.join(os.path.dirname(_f), _h))
         if not os.path.exists(_p): _problems.append(f"{_f[len(OUT):]}: broken link {_h}")
+# search-result icon: Google needs a square favicon of at least 48x48px, linked from the home page
+from PIL import Image as _Im
+_home = open(f"{OUT}/index.html").read()
+_ok = False
+for _sz, _href in re.findall(r'<link rel="icon"[^>]*sizes="(\d+)x\d+"[^>]*href="([^"]+)"', _home):
+    _fp = OUT + _href
+    if int(_sz) >= 48 and os.path.exists(_fp) and not _fp.endswith(".ico"):
+        _w, _h = _Im.open(_fp).size
+        _ok = _ok or (_w == _h and _w >= 48 and _w % 48 == 0)
+if not _ok: _problems.append("home page has no square favicon of at least 48x48px (Google shows no site icon without one)")
+if not os.path.exists(f"{OUT}/favicon.ico"): _problems.append("missing /favicon.ico")
 if _problems:
     print("LAUNCH-READINESS SCAN FAILED, do not publish:\n" + "\n".join(_problems[:50])); _sys.exit(1)
 print("launch-readiness scan: clean")
