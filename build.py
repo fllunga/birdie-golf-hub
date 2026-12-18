@@ -32,6 +32,23 @@ if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT)
 
 def esc(s): return html.escape(s, quote=True)
+
+# Title case for <title> and og:title (Owner's rule: SERP titles capitalise every word except short joining words)
+_SMALL = {"a","an","the","and","but","or","nor","for","so","yet","as","at","by","in","of","on","to","up","vs","via","per"}
+def title_case(t):
+    words = t.split(" ")
+    out = []
+    for i, w in enumerate(words):
+        core = w.strip("\"'(“”‘’")
+        prev = out[-1] if out else ""
+        first = i == 0 or prev.endswith((":", "|", "–", "-", "—", "?", "!"))
+        last = i == len(words) - 1 or words[i + 1] in ("|", "–", "—")
+        if not core or any(c.isupper() for c in core[1:]) or any(ch.isdigit() for ch in core[:1]):
+            out.append(w); continue  # keep acronyms, brand casing (SkyTrak, PGA) and numbers as written
+        if core.lower() in _SMALL and not first and not last:
+            out.append(w.lower()); continue
+        out.append("-".join(p[:1].upper() + p[1:] for p in w.split("-")))
+    return " ".join(out)
 def path_of(p): return f"{p['sec']}/{p['slug']}/index.html"
 def url_of(p): return f"/{p['sec']}/{p['slug']}/"
 def rel(depth): return "../" * depth
@@ -74,6 +91,7 @@ def strip_owner(h, where):
 
 def head(title, desc, depth, canon, ld=None, search=None, full=None, image=None, otype="website"):
     t = full or (title if title == SITE else f"{title} | {SITE}")
+    t = title_case(t)
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (ld or []))
     og_img = (f'<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800">'
               f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image}">') if image else ""
