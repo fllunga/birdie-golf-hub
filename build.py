@@ -89,6 +89,7 @@ def strip_owner(h, where):
         OWNER_NOTES.append((where, re.sub("<[^>]+>", "", m).strip()))
     return re.sub(r'<div class="owner">.*?</div>\n?', "", h, flags=re.S)
 
+MITGO_TAG = '<meta name="mitgo-verification" content="ffef55d5-0eab-48b3-923d-d1c819a889fc" />\n'  # homepage only
 def head(title, desc, depth, canon, ld=None, search=None, full=None, image=None, otype="website"):
     t = full or (title if title == SITE else f"{title} | {SITE}")
     t = title_case(t)
@@ -110,7 +111,7 @@ def head(title, desc, depth, canon, ld=None, search=None, full=None, image=None,
 <meta name="claude:search" content="{esc(search or ('Birdie Golf Hub page: ' + desc))}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
-<meta name="description" content="{esc(desc)}">
+{MITGO_TAG if canon == "/" else ""}<meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{DOMAIN}{canon}">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#111111">
