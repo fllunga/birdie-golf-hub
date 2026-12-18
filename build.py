@@ -6,6 +6,9 @@ from content_rules import PAGES
 import content_howto, content_gear  # noqa: registers pages
 import glob
 from photos import figure, P as PHOTOS, abs_src
+import linking
+# link the first mention of every topic that has its own page (see linking.py)
+_AUTO_LINKS = linking.autolink(PAGES)
 RES = {}
 for _f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research', '*.json')):
     try:
@@ -409,4 +412,10 @@ if not _ok: _problems.append("home page has no square favicon of at least 48x48p
 if not os.path.exists(f"{OUT}/favicon.ico"): _problems.append("missing /favicon.ico")
 if _problems:
     print("LAUNCH-READINESS SCAN FAILED, do not publish:\n" + "\n".join(_problems[:50])); _sys.exit(1)
+_inc, _out, _link_problems = linking.audit(PAGES)
+if _link_problems:
+    print("INTERNAL LINK AUDIT FAILED (minimum in-text links per page):")
+    for _x in _link_problems: print("  -", _x)
+    _sys.exit(1)
+print(f"internal link audit: clean ({_AUTO_LINKS} first-mention links added; every page has in-text links from >= 5 pages, money pages >= 8)")
 print("launch-readiness scan: clean")

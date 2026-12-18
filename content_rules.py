@@ -46,6 +46,8 @@ A **hole-in-one** (or **ace**) is holing your tee shot. On a par 3 that is also 
 - **Divot**: the piece of turf your club takes. Replace it or fill it with sand.
 - **Fat** and **thin**: hitting the ground before the ball (fat) or catching the ball too high on the clubface (thin).
 
+To measure these numbers yourself, a [launch monitor](../../gear/best-budget-launch-monitors/index.html) records swing speed, launch and spin on every shot.
+
 ## Etiquette and slang
 
 - **Fore!**: shouted to warn anyone your ball might hit. Shout it early and loudly.
@@ -56,11 +58,15 @@ A **hole-in-one** (or **ace**) is holing your tee shot. On a par 3 that is also 
 - **Pin high**: a ball level with the hole, though to one side.
 - **Up and down**: getting the ball in the hole in two shots from off the green.
 
+Good etiquette is also about [pace of play](../../how-to/how-long-does-golf-take/index.html) and following the [dress code](../../how-to/what-to-wear-golfing/index.html).
+
 ## Handicap words
 
 - **Handicap Index**: a number showing your playing ability. [Full guide to golf handicaps](../golf-handicap/index.html).
 - **Scratch golfer**: someone with a handicap of zero. [What it takes](../scratch-golfer/index.html).
 - **Course Rating** and **Slope Rating**: how hard a course is for a scratch golfer, and how much harder it plays for everyone else.
+
+A [scratch golfer](../scratch-golfer/index.html) plays to a handicap of zero; see [what a good golf score is](../good-golf-score/index.html) for the rest of us.
 
 ## Game formats
 
@@ -112,9 +118,13 @@ Before posting, bad holes are capped. The maximum you post on any hole is **net 
 2. Play and post scores. You need **54 holes** in total to get your first Handicap Index. They can be any mix of 9 and 18-hole rounds.
 3. Keep posting every acceptable round. Your index updates daily as new scores come in.
 
+Your handicap will drop as you play more; a [scratch golfer](../scratch-golfer/index.html) is someone whose handicap has reached zero, and an [albatross](../what-is-an-albatross/index.html) is one of the rarest scores at any level.
+
 ## What is a good handicap?
 
 There's no single answer, but as a rough guide:
+
+For score targets without a handicap, see [what a good golf score is](../good-golf-score/index.html). A [scramble](../golf-scramble/index.html) often uses handicaps to balance teams.
 
 | Handicap Index | What it usually means |
 | --- | --- |
@@ -173,6 +183,8 @@ Not often, and that's fine. For a golfer shooting around 100, a birdie might com
 - Two under: [eagle](../what-is-an-eagle/index.html)
 - Three under: [albatross](../what-is-an-albatross/index.html)
 
+For every other word you'll hear on the course, see our full list of [golf terms](../golf-terms/index.html).
+
 See the whole list on our [golf terms glossary](../golf-terms/index.html).
 """,
  owner="Add your own first-birdie story here, and a photo of the scorecard if you have it.",
@@ -191,6 +203,8 @@ page(id=6, sec="rules", slug="what-is-par", type="article",
 
 Par is based mostly on a hole's length, with an allowance of **two putts** on every green. A par 4 assumes two shots to reach the green and two putts.
 
+Because women's tees are shorter, clubs built for women are lighter and more lofted too; see the [best golf clubs for women](../../gear/best-golf-clubs-for-women/index.html).
+
 | Par | Expert plan | Rough men's length |
 | --- | --- | --- |
 | Par 3 | 1 shot to the green + 2 putts | Up to about 260 yards |
@@ -202,6 +216,8 @@ Lengths are rough guides. Slope, elevation and hazards also play a part, and wom
 ## What "over par" and "under par" mean
 
 Scores are often described against par rather than as a total:
+
+Tour players at [the majors](../golf-majors/index.html) regularly finish well under par; a [scratch golfer](../scratch-golfer/index.html) averages around par on a typical course.
 
 - **Even par (E)**: level with par.
 - **Under par**: fewer strokes than par, shown with a minus sign. 3-under is written −3.
@@ -224,6 +240,8 @@ On a par-72 course, a score of 85 is +13 (13 over par).
 ## What should par mean to a beginner?
 
 Par is the expert's target, not yours. A much better personal target is **bogey golf**: one over par per hole. On a par-72 course that's a score of 90, which most recreational golfers would be very happy with. If you're brand new, aim for double bogey (108) and treat every par as a win.
+
+For realistic targets at each stage, see [what a good golf score is](../good-golf-score/index.html), and keep our [golf terms](../golf-terms/index.html) list handy.
 
 ## What is a par-3 course?
 
@@ -267,9 +285,13 @@ In 1890s Britain, the "Bogey Man" from a popular song became golf slang for an i
 3. **Avoid three-putts.** Lag long putts close rather than charging them past.
 4. **Know your distances.** Many beginners come up short because they pick the club for their best shot, not their average one.
 
+Soft [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) and comfortable [golf shoes](../../gear/best-golf-shoes-for-beginners/index.html) won't fix your swing, but they make a long round more enjoyable. Slower swingers should look at [balls for seniors](../../gear/best-golf-balls-for-seniors/index.html).
+
 ## Related terms
 
 [Par](../what-is-par/index.html) · [Birdie](../what-is-a-birdie/index.html) · [What is a good golf score?](../good-golf-score/index.html)
+
+See our full list of [golf terms](../golf-terms/index.html), and what counts as a [good golf score](../good-golf-score/index.html) for bogey golfers.
 """,
  faqs=[("What is a double bogey?","A double bogey is two over par on a hole, such as a 6 on a par 4."),
        ("What is bogey golf?","Bogey golf means averaging one over par per hole, which is about 90 on a par-72 course."),
@@ -302,6 +324,8 @@ A **double eagle** is three under par, not four. Its other name is an [albatross
 
 For tour professionals, eagles come a few times every handful of rounds, mostly on par 5s. For recreational golfers they're rare: many play for years before making one. The most likely route for an amateur is a hole-out from off the green, or a hole-in-one on a par 3.
 
+Even at [the majors](../golf-majors/index.html), eagles are rare enough to make the highlights; [scratch golfers](../scratch-golfer/index.html) make only a handful a season.
+
 ## How to give yourself an eagle chance
 
 - **Play par 5s you can reach in two.** Forward tees make this realistic.
@@ -332,6 +356,8 @@ You can't make an albatross on a par 3, because three under par would be zero.
 ## How rare is it?
 
 Very. An albatross is far rarer than a hole-in-one, because it needs both a long, accurate shot and luck. Even among tour professionals, only a handful happen each season worldwide, and many famous players have never made one. Golf media often call it the rarest score in the game.
+
+Only a few albatrosses have ever been made at [the majors](../golf-majors/index.html). For the other bird names, see [what is a birdie](../what-is-a-birdie/index.html) and our full list of [golf terms](../golf-terms/index.html).
 
 ## Albatross or double eagle?
 
@@ -374,6 +400,8 @@ Under the course rating system used by the USGA, a scratch golfer is a player wh
 
 Very good. A scratch golfer typically shoots in the low to mid 70s on a normal course, hits most greens in regulation and rarely makes worse than bogey. They're a step below tour professionals, who usually carry "plus" handicaps (better than zero).
 
+For perspective, most women's equipment is built for the much wider range of everyday golfers; see the [best golf clubs for women](../../gear/best-golf-clubs-for-women/index.html). Even scratch players rarely make an [eagle](../what-is-an-eagle/index.html), and many never play in [the majors](../golf-majors/index.html). For most golfers, a [good golf score](../good-golf-score/index.html) is far more modest.
+
 ## Where does the word come from?
 
 "Scratch" comes from old racing, where the best competitor started from a line scratched on the ground and everyone else got a head start. In golf, the scratch player gives strokes to everyone else.
@@ -411,6 +439,8 @@ Teams are usually four players, sometimes two or three.
 
 These vary by event, so always check the local rules sheet.
 
+Most clubs also expect players to follow the usual [dress code](../../how-to/what-to-wear-golfing/index.html) at scramble events, even social ones.
+
 - **Minimum drives:** each player's drive must be used a set number of times, often 2 to 4 times per round, so the long hitter can't take every tee shot.
 - **Putting order:** everyone putts from the chosen spot. Once a putt drops, the hole is over.
 - **Handicaps:** team handicaps are often a percentage of each player's handicap combined.
@@ -432,11 +462,15 @@ These vary by event, so always check the local rules sheet.
 - Team scores are low, often well under par, which is fun.
 - Your putts matter: a beginner who holes one is a hero.
 
+Scrambles also move quickly, which helps with [pace of play](../../how-to/how-long-does-golf-take/index.html), and they're a gentle way to [start playing golf](../../how-to/how-to-start-playing-golf/index.html).
+
 ## Tips to help your team
 
 - **Hit it straight, not far.** A safe ball in the fairway lets the long hitters swing freely.
 - **Putt first on the line** if your team wants to see the break.
 - **Play quickly.** Ready golf keeps the event moving.
+
+Team handicaps keep scrambles fair, so even a mixed group of beginners and a [scratch golfer](../scratch-golfer/index.html) can compete.
 """,
  faqs=[("What is a scramble in golf?","A team format where everyone hits, the team picks the best shot and all players play from that spot until the ball is holed."),
        ("How many people are on a golf scramble team?","Usually four, although two and three-person scrambles are also common."),
@@ -468,6 +502,8 @@ page(id=12, sec="rules", slug="golf-majors", type="article",
 
 Women's professional golf has **five** majors:
 
+Inspired to play yourself? Our guide to the [best golf clubs for women](../../gear/best-golf-clubs-for-women/index.html) covers the easiest sets to start with.
+
 1. The Chevron Championship
 2. U.S. Women's Open
 3. KPMG Women's PGA Championship
@@ -478,9 +514,13 @@ Women's professional golf has **five** majors:
 
 The over-50 Champions Tour also has its own set of senior majors, including the U.S. Senior Open and the Senior PGA Championship.
 
+Senior professionals often switch to softer shafts and more lofted clubs, the same changes we recommend in the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html).
+
 ## Why majors matter to you as a beginner
 
 Watching majors is one of the best free golf lessons there is. Notice how pros pick conservative targets, take their time over putts and recover calmly from bad shots. Those habits work at every level.
+
+Watching the majors is a great way to learn the [golf terms](../golf-terms/index.html) you'll hear on the course, from a [birdie](../what-is-a-birdie/index.html) to the rare [albatross](../what-is-an-albatross/index.html). Tour players also follow a strict [dress code](../../how-to/what-to-wear-golfing/index.html), which is a good guide for what to wear at your own club.
 """,
  faqs=[("What month is the Masters?","The Masters is played every April at Augusta National Golf Club in Georgia."),
        ("Which is the oldest golf major?","The Open Championship, first played in 1860."),
@@ -504,13 +544,19 @@ page(id=19, sec="rules", slug="good-golf-score", type="article",
 | Under 80 | Low-handicap territory. A small minority of golfers get here regularly |
 | Around 72 | [Scratch golf](../scratch-golfer/index.html) |
 
+At the top end, a [scratch golfer](../scratch-golfer/index.html) shoots around par; a single [birdie](../what-is-a-birdie/index.html) in a round is a milestone for most beginners.
+
 ## What's a good score for 9 holes?
 
 Halve the numbers above. Under 50 for 9 holes is a great early goal for a beginner, and under 45 is a sign you're ready to break 90 over 18.
 
+Nine holes usually take about two hours ([see typical round times](../../how-to/how-long-does-golf-take/index.html)), which makes them a great place to start.
+
 ## What's a good score for a beginner?
 
 In your first season, don't fixate on the total. Better measures are:
+
+A [scramble](../golf-scramble/index.html) is a fun way to score well while you learn, and even the pros in [the majors](../golf-majors/index.html) make bogeys. If you're just setting out, start with [how to start playing golf](../../how-to/how-to-start-playing-golf/index.html).
 
 - Fewer lost balls than last time
 - Fewer three-putts
@@ -524,6 +570,8 @@ A simple personal par is to treat every hole as one or two shots longer than its
 2. **Fix the big numbers first.** Most strokes for beginners are lost on a few disaster holes. Avoid penalties and aim for the fat part of the fairway and green.
 3. **Short game practice.** Half your strokes are within 50 yards of the hole.
 4. **Use the right equipment.** Forgiving clubs and soft, cheap balls help. See our [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html) and [best golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html).
+
+The right equipment helps too: a [forgiving beginner set](../../gear/best-golf-clubs-for-beginners/index.html) and soft [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html).
 
 ## Track your progress with a handicap
 
