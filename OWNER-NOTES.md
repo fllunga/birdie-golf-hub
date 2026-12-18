@@ -6,7 +6,7 @@ These notes are kept out of the public site. Each one is something only the owne
 - **/how-to/how-to-start-playing-golf/**: Add a short paragraph on how you started playing and the one thing you wish you'd known sooner.
 - **/gear/best-golf-clubs-for-beginners/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-driver-for-beginners/**: add hands-on notes and your own photos once you've tested products for this guide.
-- **/gear/best-womens-golf-club-sets/**: add hands-on notes and your own photos once you've tested products for this guide.
+- **/gear/best-golf-clubs-for-women/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-golf-clubs-for-seniors/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-golf-balls-for-beginners/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-golf-balls-for-seniors/**: add hands-on notes and your own photos once you've tested products for this guide.
@@ -15,5 +15,5 @@ These notes are kept out of the public site. Each one is something only the owne
 - **/gear/best-golf-bags-for-men/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-golf-nets/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/gear/best-budget-launch-monitors/**: add hands-on notes and your own photos once you've tested products for this guide.
-- **/gear/best-home-golf-simulators/**: add hands-on notes and your own photos once you've tested products for this guide.
+- **/gear/best-golf-simulator-for-home/**: add hands-on notes and your own photos once you've tested products for this guide.
 - **/about/**: check this story reads in your own words. Optional details that build reader trust: where you usually play, how often, and your current handicap.

@@ -1,5 +1,5 @@
 {
- "slug": "best-home-golf-simulators",
+ "slug": "best-golf-simulator-for-home",
  "checked": "2026-12-08",
  "picks": [
   {
@@ -24,13 +24,30 @@
     "Page showed a backorder until 2/1, and net size is not listed."
    ],
    "quotes": [
-    {"text": "Home Tee Hero is a stand out and unique feature", "source": "Golf Monthly", "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"},
-    {"text": "The R10, sitting behind the ball, will require a lot more room depth.", "source": "Breaking Eighty", "url": "https://breakingeighty.com/garmin-approach-r10-review"}
+    {
+     "text": "Home Tee Hero is a stand out and unique feature",
+     "source": "Golf Monthly",
+     "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"
+    },
+    {
+     "text": "The R10, sitting behind the ball, will require a lot more room depth.",
+     "source": "Breaking Eighty",
+     "url": "https://breakingeighty.com/garmin-approach-r10-review"
+    }
    ],
    "sources": [
-    {"name": "PGA TOUR Superstore bundle page", "url": "https://www.pgatoursuperstore.com/swingnet-pro-golf-net-and-swingturf-5x5-and-garmin-r10-bundle/silverrainorshinebundle4.html"},
-    {"name": "Golf Monthly Garmin R10 review", "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"},
-    {"name": "Breaking Eighty Garmin R10 review", "url": "https://breakingeighty.com/garmin-approach-r10-review"}
+    {
+     "name": "PGA TOUR Superstore bundle page",
+     "url": "https://www.pgatoursuperstore.com/swingnet-pro-golf-net-and-swingturf-5x5-and-garmin-r10-bundle/silverrainorshinebundle4.html"
+    },
+    {
+     "name": "Golf Monthly Garmin R10 review",
+     "url": "https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review"
+    },
+    {
+     "name": "Breaking Eighty Garmin R10 review",
+     "url": "https://breakingeighty.com/garmin-approach-r10-review"
+    }
    ]
   },
   {
@@ -55,13 +72,30 @@
     "No independent review of the SwingBay enclosure found; mat size listed inconsistently."
    ],
    "quotes": [
-    {"text": "A good value and easy to use", "source": "Golf Monthly", "url": "https://golfmonthly.com/reviews/golf-tech-and-training-aids/rapsodo-mlm2pro-launch-monitor-review"},
-    {"text": "game-changing for your practice sessions", "source": "National Club Golfer", "url": "https://www.nationalclubgolfer.com/reviews/launch-monitors/rapsodo-mlm2-pro-launch-monitor-review/"}
+    {
+     "text": "A good value and easy to use",
+     "source": "Golf Monthly",
+     "url": "https://golfmonthly.com/reviews/golf-tech-and-training-aids/rapsodo-mlm2pro-launch-monitor-review"
+    },
+    {
+     "text": "game-changing for your practice sessions",
+     "source": "National Club Golfer",
+     "url": "https://www.nationalclubgolfer.com/reviews/launch-monitors/rapsodo-mlm2-pro-launch-monitor-review/"
+    }
    ],
    "sources": [
-    {"name": "PGA TOUR Superstore bundle page", "url": "https://www.pgatoursuperstore.com/swingbay-enclosure-and-rapsodo-mlm2-pro-bundle/goldrainorshinebundle5.html"},
-    {"name": "Golf Monthly MLM2PRO review", "url": "https://golfmonthly.com/reviews/golf-tech-and-training-aids/rapsodo-mlm2pro-launch-monitor-review"},
-    {"name": "National Club Golfer MLM2PRO review", "url": "https://www.nationalclubgolfer.com/reviews/launch-monitors/rapsodo-mlm2-pro-launch-monitor-review/"}
+    {
+     "name": "PGA TOUR Superstore bundle page",
+     "url": "https://www.pgatoursuperstore.com/swingbay-enclosure-and-rapsodo-mlm2-pro-bundle/goldrainorshinebundle5.html"
+    },
+    {
+     "name": "Golf Monthly MLM2PRO review",
+     "url": "https://golfmonthly.com/reviews/golf-tech-and-training-aids/rapsodo-mlm2pro-launch-monitor-review"
+    },
+    {
+     "name": "National Club Golfer MLM2PRO review",
+     "url": "https://www.nationalclubgolfer.com/reviews/launch-monitors/rapsodo-mlm2-pro-launch-monitor-review/"
+    }
    ]
   },
   {
@@ -86,12 +120,26 @@
     "Reviewers say the cheaper SkyTrak+ suits most golfers if still sold."
    ],
    "quotes": [
-    {"text": "arguably the best data-per-dollar you can get in a launch monitor right now", "source": "GolfLink", "url": "https://golflink.com/equipment/skytrak-st-max-review-3579027"},
-    {"text": "The ST MAX is an excellent launch monitor", "source": "Breaking Eighty", "url": "https://breakingeighty.com/skytrak-st-max"}
+    {
+     "text": "arguably the best data-per-dollar you can get in a launch monitor right now",
+     "source": "GolfLink",
+     "url": "https://golflink.com/equipment/skytrak-st-max-review-3579027"
+    },
+    {
+     "text": "The ST MAX is an excellent launch monitor",
+     "source": "Breaking Eighty",
+     "url": "https://breakingeighty.com/skytrak-st-max"
+    }
    ],
    "sources": [
-    {"name": "GolfLink review", "url": "https://golflink.com/equipment/skytrak-st-max-review-3579027"},
-    {"name": "Breaking Eighty review", "url": "https://breakingeighty.com/skytrak-st-max"}
+    {
+     "name": "GolfLink review",
+     "url": "https://golflink.com/equipment/skytrak-st-max-review-3579027"
+    },
+    {
+     "name": "Breaking Eighty review",
+     "url": "https://breakingeighty.com/skytrak-st-max"
+    }
    ]
   }
  ]

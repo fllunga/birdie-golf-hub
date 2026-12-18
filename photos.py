@@ -26,7 +26,7 @@ P = {
  "what-to-wear-golfing":      ("LTXxUja2z8o","photo-1761074974307-c4e5c51a9156","Golfer in golf attire walking on a green","kari ham","karihamphotography","#597326"),
  "best-golf-clubs-for-beginners": ("54bJ9bQyzuQ","photo-1675106643681-da7ad12e926f","A bag full of golf clubs","Kawê Rodrigues","kawerodriguess","#8c8c7a"),
  "best-driver-for-beginners":     ("vij8SWuJSw0","photo-1794577718130-f3ad24d9c7d7","Golfer setting up to a ball on the tee","proudlyswazi","proudlyswazi","#737326"),
- "best-womens-golf-club-sets":    ("lQw5AE8ImTo","photo-1696104470342-b1ed3afe8381","Woman teeing off on an autumn morning","Mike Cox","iprefermike","#73400c"),
+ "best-golf-clubs-for-women":    ("WQgHrKpVa1k","photo-1713729372679-7feb052d74a6","Golf bag full of clubs, from driver to irons, on the back of a golf cart","Justine Sterling","justinesterling","#c8c8c0"),
  "best-golf-clubs-for-seniors":   ("MtK8MscKEG4","photo-1624456844739-f4949b946645","Golfer holding a club on the course","Lucas Alexander","ucaslexander","#7a8c8c"),
  "best-golf-balls-for-beginners": ("1LFNyRzdo4M","photo-1703293024102-44224053a305","A pile of practice golf balls","Robert Ruggiero","robert2301","#738ca6"),
  "best-golf-balls-for-seniors":   ("Zm-ncXnUoQM","photo-1676012120403-42a8ae3f998e","White golf balls in a box","QingYu","kukaka","#0c2626"),
@@ -35,7 +35,11 @@ P = {
  "best-golf-bags-for-men":        ("dKyxz8eozlE","photo-1664991307596-44cb359c0bea","Golf bag strapped to a cart","Reiley Costa","reileycosta","#7a7a6a"),
  "best-golf-nets":                ("1oZamY4tkbw","photo-1656799273164-3e499b47cded","Club and balls on a driving range","Daniel Stenholm","danielstenholm","#7a8c6a"),
  "best-budget-launch-monitors":   ("V04Gm2rxfEw","photo-1763114696334-6efac2769d6b","Indoor chipping setup with a launch monitor","Chiputt Golf","chiputt_golf","#597326"),
- "best-home-golf-simulators":     ("-oMufmc5JjI","photo-1763032859297-6f245877e074","Indoor practice mat set up at home","Chiputt Golf","chiputt_golf","#6a6a5a"),
+ "clubs-driver-head":  ("yfC9hxaIDh8","photo-1697448524524-99416ed5dbba","Close-up of a golf driver head next to another club","Benny Hassum","bennyhassum","#404026"),
+ "clubs-irons-bag":    ("_-6iQvIunqA","photo-1530028828-25e8270793c5","Set of steel golf irons standing in a golf bag","sydney Rae","srz","#3a2a2a"),
+ "sim-home-room":      ("d9GBX1a9dQ4","photo-1762952078331-a680492cffe3","Home golf room with a course on a big screen and putting mats on the floor","Chiputt Golf","chiputt_golf","#8c8c8c"),
+ "sim-indoor-bay":     ("f-CULsU0Xxg","photo-1578510933691-7e3ac75257c1","Golfer hitting a shot in an indoor golf bay","Anvesh","anvesh1616","#404059"),
+ "best-golf-simulator-for-home":     ("-oMufmc5JjI","photo-1763032859297-6f245877e074","Indoor practice mat set up at home","Chiputt Golf","chiputt_golf","#6a6a5a"),
 }
 UTM = "?utm_source=birdie_golf_hub&utm_medium=referral"
 
@@ -47,10 +51,20 @@ def credit_html(key):
     return (f'Photo by <a href="https://unsplash.com/@{user}{UTM}" rel="noopener">{name}</a> on '
             f'<a href="https://unsplash.com/{UTM}" rel="noopener">Unsplash</a>')
 
+import os as _os
+_IMG = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "img")
+def src(key, w=1200, root=""):
+    """Self-hosted WebP when we have it, otherwise hotlink Unsplash (as their API terms ask)."""
+    f = f"{key}{'-sm' if w <= 600 else ''}.webp"
+    return f"{root}img/{f}" if _os.path.exists(_os.path.join(_IMG, f)) else url(key, w)
+def abs_src(key, domain):
+    s = src(key)
+    return s if s.startswith("http") else f"{domain}/{s}"
+
 def figure(key, cls="ph", w=1200, eager=False, cap=True, root=""):
     pid, img, alt, name, user, col = P[key]
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (f'<figure class="{cls}" style="background:{col}">'
-            f'<img src="{root}img/{key}{"-sm" if w <= 600 else ""}.webp" alt="{alt}" width="1200" height="800" {load} decoding="async" '
+            f'<img src="{src(key, w, root)}" alt="{alt}" width="1200" height="800" {load} decoding="async" '
             f'onerror="this.remove()">'
             + (f'<figcaption>{credit_html(key)}</figcaption>' if cap else '') + '</figure>')

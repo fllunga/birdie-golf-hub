@@ -1,10 +1,11 @@
+import datetime as _dt
 import os, re, json, html, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import markdown
 from content_rules import PAGES
 import content_howto, content_gear  # noqa: registers pages
 import glob
-from photos import figure, P as PHOTOS
+from photos import figure, P as PHOTOS, abs_src
 RES = {}
 for _f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research', '*.json')):
     try:
@@ -68,9 +69,11 @@ def strip_owner(h, where):
         OWNER_NOTES.append((where, re.sub("<[^>]+>", "", m).strip()))
     return re.sub(r'<div class="owner">.*?</div>\n?', "", h, flags=re.S)
 
-def head(title, desc, depth, canon, ld=None, search=None, full=None):
+def head(title, desc, depth, canon, ld=None, search=None, full=None, image=None, otype="website"):
     t = full or (title if title == SITE else f"{title} | {SITE}")
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (ld or []))
+    og_img = (f'<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800">'
+              f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image}">') if image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -87,9 +90,10 @@ def head(title, desc, depth, canon, ld=None, search=None, full=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="impact-site-verification" value="807d11de-37ce-4c35-a703-42e83e0f7268">
 <meta name="description" content="{esc(desc)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{DOMAIN}{canon}">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#111111">
-<meta property="og:title" content="{esc(t)}"><meta property="og:site_name" content="{SITE}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
+<meta property="og:title" content="{esc(t)}"><meta property="og:site_name" content="{SITE}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="{otype}"><meta property="og:url" content="{DOMAIN}{canon}">{og_img}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel(depth)}assets/site.css">
@@ -170,6 +174,11 @@ for p in PAGES:
     depth = 2
     sec_name = SECTIONS[p["sec"]][0]
     body_html = render_md(p["body"])
+    figkeys = re.findall(r"\{\{fig:([a-z0-9-]+)\}\}", p["body"])
+    for _k in figkeys:
+        body_html = body_html.replace(f"<p>{{{{fig:{_k}}}}}</p>", figure(_k, "ph", root="../../"))
+    pdate_iso = p.get("date", UPDATED_ISO)
+    pdate_h = _dt.date.fromisoformat(p["date"]).strftime("%b %-d, %Y") if p.get("date") else UPDATED
     # insert in-content ad after the 2nd H2
     parts = body_html.split("<h2>")
     if len(parts) > 3:
@@ -185,18 +194,18 @@ for p in PAGES:
     related = "".join(card(P[i], depth, cta=False) for i in p["related"])
     disc = '<div class="disc">We may earn a commission if you buy through links on this page, at no extra cost to you.</div>' if p["type"] == "gear" else ""
     mins = max(2, round(words(p) / 220))
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "image": [f"{DOMAIN}/img/{p['slug']}.webp"], "datePublished": PUBLISHED_ISO, "dateModified": UPDATED_ISO, "inLanguage": "en-US", "author": dict(ORG), "publisher": ORG_REF, "mainEntityOfPage": {"@type": "WebPage", "@id": DOMAIN + url_of(p)}, "isPartOf": {"@id": DOMAIN + "/#website"}},
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "image": [abs_src(k, DOMAIN) for k in [p["slug"]] + figkeys], "datePublished": p.get("published", PUBLISHED_ISO), "dateModified": pdate_iso, "inLanguage": "en-US", "author": dict(ORG), "publisher": ORG_REF, "mainEntityOfPage": {"@type": "WebPage", "@id": DOMAIN + url_of(p)}, "isPartOf": {"@id": DOMAIN + "/#website"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]},
           crumbs(("Home", "/"), (sec_name, f"/{p['sec']}/"), (p["title"], None))]
     _picks = (RES.get(p["slug"]) or {}).get("picks") or []
     if p["type"] == "gear" and _picks:
         ld.append({"@context": "https://schema.org", "@type": "ItemList", "name": p["title"], "numberOfItems": len(_picks), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": k["product"], "url": f"{DOMAIN}{url_of(p)}#pick-{i+1}"} for i, k in enumerate(_picks)]})
-    page_html = head(p["title"], p["desc"], depth, url_of(p), ld, f"{p['title']} on Birdie Golf Hub, a beginner golf website. {p['desc']}") + header(depth, p["sec"]) + f"""
+    page_html = head(p["title"], p["desc"], depth, url_of(p), ld, f"{p['title']} on Birdie Golf Hub, a beginner golf website. {p['desc']}", full=p.get("full_title"), image=abs_src(p["slug"], DOMAIN), otype="article") + header(depth, p["sec"]) + f"""
 <div class="band"><div class="wrap layout">
 <article class="art">
 <div class="crumb"><a href="../../index.html">Home</a> › <a href="../index.html">{esc(sec_name)}</a> › {esc(p['title'])}</div>
 <h1>{esc(p['title'])}</h1>
-<div class="meta"><span>By the Birdie Golf Hub team</span><span>Updated {UPDATED}</span><span>{mins} min read</span></div>
+<div class="meta"><span>By the Birdie Golf Hub team</span><span>Updated {pdate_h}</span><span>{mins} min read</span></div>
 {disc}
 <p class="answer">{inline_md(p['answer'])}</p>
 {figure(p['slug'], 'ph hero-ph', eager=True, root='../../')}
@@ -348,7 +357,8 @@ open(f"{OUT}/index.html", "w").write(home)
 
 # ---------- sitemap + robots ----------
 urls = ["/", "/rules/", "/how-to/", "/gear/"] + [url_of(p) for p in PAGES] + [f"/{s}/" for s in SIMPLE]
-open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+_LM = {url_of(q): q["date"] for q in PAGES if q.get("date")}
+open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{_LM.get(u, UPDATED_ISO)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 
 # llms.txt: plain-markdown map of the site for AI assistants and agents (llmstxt.org format)
@@ -367,6 +377,11 @@ _llms += ["## Optional", "", f"- [About Birdie Golf Hub]({DOMAIN}/about/): who r
 open(f"{OUT}/llms.txt", "w").write("\n".join(_llms))
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "OWNER-NOTES.md"), "w") as _f:
     _f.write("# Owner input still needed\n\nThese notes are kept out of the public site. Each one is something only the owner can add.\n\n" + "".join(f"- **{w}**: {n}\n" for w, n in OWNER_NOTES))
+REDIRECTS = {"/gear/best-womens-golf-club-sets/": "/gear/best-golf-clubs-for-women/",
+             "/gear/best-home-golf-simulators/": "/gear/best-golf-simulator-for-home/"}
+with open(f"{OUT}/_redirects", "w") as _f:
+    for _o, _n in REDIRECTS.items():
+        _f.write(f"{_o} {_n} 301\n{_o.rstrip('/')} {_n} 301\n{_o}index.html {_n} 301\n")
 print("built", sum(len(f) for _, _, f in os.walk(OUT)), "files;", sum(words(p) for p in PAGES), "words")
 
 # ---------- launch-readiness scan: never publish a site that looks unfinished ----------
