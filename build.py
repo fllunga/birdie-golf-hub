@@ -170,7 +170,10 @@ def review_block(p):
                if br.get("stars") and br.get("count") else "")
         quotes = "".join(f'<blockquote>&ldquo;{esc(q["text"])}&rdquo;<cite>&mdash; <a href="{esc(q["url"])}" rel="nofollow noopener">{esc(q["source"])}</a></cite></blockquote>' for q in (k.get("quotes") or [])[:2] if q.get("text") and q.get("url"))
         srcs = ", ".join(f'<a href="{esc(x["url"])}" rel="nofollow noopener">{esc(x["name"])}</a>' for x in (k.get("sources") or []) if x.get("url"))
-        btn = f'<a class="pill" href="{esc(k["url"])}" rel="nofollow noopener">Check price at {esc(retailer)}</a>' if k.get("url") else ""
+        if k.get("affiliate_url"):  # approved affiliate link: sponsored, opens in a new tab
+            btn = f'<a class="pill" href="{esc(k["affiliate_url"])}" rel="sponsored nofollow noopener" target="_blank">Check price at {esc(retailer)}</a>'
+        else:
+            btn = f'<a class="pill" href="{esc(k["url"])}" rel="nofollow noopener">Check price at {esc(retailer)}</a>' if k.get("url") else ""
         pro = "".join(f"<li>{esc(x)}</li>" for x in k.get("praise") or [])
         con = "".join(f"<li>{esc(x)}</li>" for x in k.get("complaints") or [])
         cards.append(f"""<article class="rv nopic" id="{a}"><div>
