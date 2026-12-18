@@ -146,6 +146,7 @@ def footer(depth):
 <div><b>Site</b><a href="{r}about/index.html">About</a><a href="{r}affiliate-disclosure/index.html">Affiliate disclosure</a><a href="{r}privacy-policy/index.html">Privacy policy</a><a href="{r}contact/index.html">Contact</a></div>
 <div class="legal">© 2026 Birdie Golf Hub · Photos from Unsplash, credited on each page</div>
 </div></footer>
+<script type="text/javascript" src="https://s.skimresources.com/js/315005X1803854.skimlinks.js"></script>
 </body></html>"""
 
 def card(p, depth, cta=True):
