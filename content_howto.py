@@ -444,9 +444,13 @@ page(id=31, sec="how-to", slug="how-to-stop-topping-the-golf-ball", type="articl
  body="""
 ## What a topped shot is
 
-You top the ball when the leading edge of the club hits the ball above its equator. The ball rolls or bounces a short way instead of flying. Topping is one of the most common golf mishits for beginners, and the good news is that it almost always comes from a handful of fixable habits.
+You top the ball when the bottom edge of the club strikes the ball above its middle. Instead of flying, it skids or bounces a few yards along the ground.
 
-## The five most common causes
+Topping is one of the most common golf mishits for beginners. The good news is that it almost always comes from a handful of habits you can fix.
+
+## Why am I topping the golf ball?
+
+Here are the five causes we see most, with a quick fix for each.
 
 | Cause | What it looks like | Quick fix |
 | --- | --- | --- |
@@ -454,23 +458,29 @@ You top the ball when the leading edge of the club hits the ball above its equat
 | Trying to lift the ball | Wrists flick upward at impact (a "scoop") | Let the club's loft do the lifting; hit down with irons |
 | Weight stuck on the back foot | You fall backward at the finish | Finish with most of your weight on your front foot |
 | Ball too far forward | The club reaches the bottom of its arc before the ball | Move irons back toward the middle of your stance |
-| Tension and straight, stiff arms | Arms pull in and shorten the swing | Relax your grip pressure and let your arms extend |
+| Tension and stiff arms | Arms pull in and shorten the swing | Relax your grip and let your arms extend |
 
 ### 1. Losing your posture
 
-At address you bend forward from the hips. If you straighten up during the downswing, your hands and club rise too, often by an inch or two, which is enough to catch the top of the ball. Many golf beginners stand up because they want to see where the ball goes, which is the reason so many shots get topped. Keep your eyes on the back of the ball until it's gone.
+At address you bend forward from the hips. If you **straighten up during the downswing**, your hands and club rise with you. An inch or two is enough to catch the top of the ball.
+
+Most beginners stand up because they want to see where the ball goes, and that's exactly when they top it. Keep your eyes on the back of the ball until it's gone.
 
 ### 2. Trying to help the ball into the air
 
-This is the big one. Irons have loft built in, so the ball goes up when you hit **down** on it. When you try to scoop it up, the club starts rising before it reaches the ball. With an iron, the club should meet the ball first and then brush the turf just in front of it.
+This is the big one. Irons have loft built in, so the ball goes up when you **hit down on it**.
+
+When you try to scoop it up, the club starts rising before it reaches the ball. With an iron, the club should meet the ball first and then brush the turf just in front of it.
 
 ### 3. Weight hanging back
 
-If your weight stays on your back foot, the low point of your swing moves behind the ball. The club either hits the ground first (a fat shot) or bounces up into the top of the ball. A good finish has your belt buckle facing the target and your back heel off the ground.
+If your weight stays on your back foot, the low point of your swing moves behind the ball. The club either hits the ground first (a fat shot) or bounces up into the top of the ball.
+
+A good finish has **your belt buckle facing the target** and your back heel off the ground.
 
 ### 4. Ball position
 
-Ball position moves the low point of your swing relative to the ball:
+Where the ball sits in your stance decides where the club bottoms out.
 
 | Club | Where the ball goes |
 | --- | --- |
@@ -479,37 +489,41 @@ Ball position moves the low point of your swing relative to the ball:
 | Hybrids and fairway woods | A ball or two forward of middle |
 | Driver | Off the inside of your front heel |
 
-If you play irons too far forward, the club is already rising when it reaches the ball. That's a classic way to top the ball even with an otherwise good swing.
+If you play irons too far forward, the club is already rising when it gets to the ball. That's a classic way to top the ball, even with an otherwise good swing.
 
 ### 5. Tension
 
-A death grip shortens your arms and pulls the club up through impact. On a 1 to 10 scale, hold the club at about a 4 or 5, firm enough to control it, loose enough to swing freely. See [how to hold a golf club](../how-to-hold-a-golf-club/index.html) for the grip itself.
+A death grip shortens your arms and pulls the club up through impact. On a scale of 1 to 10, **hold the club at about a 4 or 5**: firm enough to control it, loose enough to swing freely.
 
-## Three drills to stop topping the ball
+See [how to hold a golf club](../how-to-hold-a-golf-club/index.html) for the grip itself.
 
-Start with a towel. Lay it on the ground about a hand's width behind the ball. Hit the ball without touching the towel. This trains you to move your low point forward and strike down, which will help you stop topping irons and wedges.
+## How to avoid topping the ball: three drills
 
-Next, try a line drill. At the range, or in your garden with foam balls, draw a line with chalk or spray paint (or lay a club down) and practise brushing the grass on the target side of the line. Then put a ball on the line. Your divot or brush mark should start at the line, not behind it.
+These three drills help you stop topping the ball. They take ten minutes and work at the range or at home with foam golf balls.
 
-Finally, hit some half swings with your feet almost touching. You can't sway or fall back without losing balance, so you learn to rotate and stay centred over the ball.
+- Lay a **towel on the ground a hand's width behind the ball** and hit without touching it. It moves your low point forward and teaches you to strike down.
+- Draw a line with chalk or lay a club on the ground, then practise **brushing the grass on the target side of the line**. Put a ball on the line once your brush marks start there.
+- Hit half swings with **your feet almost touching**. You can't sway or fall back without losing balance, so you learn to turn and stay centred.
+
+Start with the towel drill. If your misses improve, add the other two over the next few sessions.
 
 ## Topping your driver or fairway woods
 
 Woods are a little different, because you sweep them rather than hit down.
 
-With the driver, tee the ball so about half of it sits above the top of the clubface, play it off your front heel, and feel as if you swing slightly up through it. A tee that's too low is one of the most common causes of topped drives.
-
-With fairway woods and hybrids, sweep the ball off the turf with a shallow swing. Don't try to lift it, and don't chop down steeply either.
+- With the driver, **tee the ball so about half of it sits above the clubface**, play it off your front heel and swing slightly up through it. A tee that's too low is one of the most common causes of topped drives.
+- With fairway woods and hybrids, **sweep the ball off the turf** with a shallow swing. Don't try to lift it, and don't chop down steeply either.
 
 ## When to get help
 
-If you're still hitting topped shots after a few range sessions, book one golf lesson. A coach can spot whether it's posture, weight or ball position in a few swings and help you correct it, which is faster than guessing. Many of the same habits cause slices too, so it's worth reading [how to fix a slice](../how-to-fix-a-slice/index.html) next.
+Still hitting topped shots after a few range sessions? Book one golf lesson. A coach can spot whether it's posture, weight or ball position in a few swings, and help you correct it faster than guessing.
 
-For the full swing from setup to finish, start with our pillar guide, [how to swing a golf club](../how-to-swing-a-golf-club/index.html).
+Many of the same habits cause slices too, so [how to fix a slice](../how-to-fix-a-slice/index.html) is worth reading next. For the full swing from setup to finish, start with our guide on [how to swing a golf club](../how-to-swing-a-golf-club/index.html).
 """,
  faqs=[("Why do I keep topping the golf ball?","Usually because you stand up during the downswing, try to lift the ball into the air, or leave your weight on your back foot. All three raise the bottom of your swing above the ball."),
        ("Should I keep my head down to stop topping?","Keep your eyes on the ball until it's gone, but don't force your chin into your chest. What matters more is keeping your chest over the ball and your posture steady."),
        ("Is it better to top the ball or hit it fat?","Neither is good, but a topped shot often still runs forward, while a fat shot can travel only a few yards. Both have the same root causes and the same fixes."),
+       ("How do I avoid topping the ball in golf?","Bend from the hips and stay in that posture through impact, hit down on your irons instead of scooping, finish with your weight on your front foot and play the ball in the middle of your stance with short irons."),
        ("Why do I top my driver but not my irons?","Most often the tee is too low, the ball is too far back in your stance, or you're swinging down too steeply. Tee it higher, play it off your front heel and sweep up through it.")],
  related=[16,17,15,2])
 
