@@ -1,0 +1,201 @@
+{
+ "source": "Owner's Semrush keyword export (US), clustered Dec 2026",
+ "cadence": "2 guides a week: Tuesday and Friday",
+ "queue": [
+  {
+   "order": 1,
+   "keyword": "what hand do you wear a golf glove on",
+   "hub": "Shoes & apparel",
+   "cluster_volume": 5110,
+   "avg_kd": 3,
+   "secondary": [
+    "what hand to wear golf glove",
+    "which hand do you wear a golf glove",
+    "which hand do you wear golf glove",
+    "what hand do you wear golf glove",
+    "which hand to wear golf glove"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 2,
+   "keyword": "how to clean golf clubs",
+   "hub": "How to play & swing",
+   "cluster_volume": 5380,
+   "avg_kd": 11,
+   "secondary": [
+    "clean golf clubs",
+    "how do you clean golf clubs",
+    "how to clean your golf clubs",
+    "what to clean golf clubs with",
+    "how do i clean golf clubs"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 3,
+   "keyword": "how many dimples on a golf ball",
+   "hub": "Balls",
+   "cluster_volume": 9360,
+   "avg_kd": 18,
+   "secondary": [
+    "how many dimples are on a golf ball",
+    "golf ball dimples",
+    "dimples on a golf ball",
+    "dimples on a golf ball how many",
+    "golf ball how many dimples"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 4,
+   "keyword": "how to regrip golf clubs",
+   "hub": "Clubs",
+   "cluster_volume": 7530,
+   "avg_kd": 14,
+   "secondary": [
+    "how regrip golf club",
+    "regrip golf clubs",
+    "how to regrip a golf club",
+    "how much to regrip golf clubs",
+    "how do i regrip a golf club"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 5,
+   "keyword": "what is slope rating in golf",
+   "hub": "Golf terms",
+   "cluster_volume": 3230,
+   "avg_kd": 14,
+   "secondary": [
+    "what is a slope rating in golf",
+    "what does slope and rating mean in golf",
+    "what does slope rating mean in golf",
+    "what does the slope rating mean in golf",
+    "what is rating and slope in golf"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 6,
+   "keyword": "how to measure golf club length",
+   "hub": "How to play & swing",
+   "cluster_volume": 4830,
+   "avg_kd": 15,
+   "secondary": [
+    "how do you measure the length of a golf club",
+    "how to measure golf clubs length",
+    "how to measure a golf club length",
+    "how to measure the length of a golf club",
+    "how to measure length of a golf club"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 7,
+   "keyword": "what does bounce mean on a golf wedge",
+   "hub": "Clubs",
+   "cluster_volume": 2330,
+   "avg_kd": 11,
+   "secondary": [
+    "what is bounce in golf wedges",
+    "what is golf wedge bounce",
+    "bounce golf wedges",
+    "what does bounce mean on golf wedges",
+    "what is wedge bounce in golf"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 8,
+   "keyword": "what is skins in golf",
+   "hub": "Golf terms",
+   "cluster_volume": 2830,
+   "avg_kd": 18,
+   "secondary": [
+    "what are skins in golf",
+    "what is skins golf",
+    "what is golf skins",
+    "what is a skin in golf",
+    "what does skins mean in golf"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 9,
+   "keyword": "what does fore mean in golf",
+   "hub": "Golf terms",
+   "cluster_volume": 2090,
+   "avg_kd": 10,
+   "secondary": [
+    "fore golf meaning",
+    "fore in golf what does it mean",
+    "what is a fore in golf",
+    "what is fore in golf",
+    "what does fore in golf mean"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 10,
+   "keyword": "how to increase golf swing speed",
+   "hub": "How to play & swing",
+   "cluster_volume": 2380,
+   "avg_kd": 17,
+   "secondary": [
+    "how to increase swing speed in golf",
+    "how to increase my golf swing speed",
+    "how to increase your golf swing speed",
+    "how to increase swing speed golf",
+    "how do i increase my golf swing speed"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 11,
+   "keyword": "how to get backspin on a golf ball",
+   "hub": "How to play & swing",
+   "cluster_volume": 2010,
+   "avg_kd": 12,
+   "secondary": [
+    "how to backspin a golf ball",
+    "how do you backspin a golf ball",
+    "how do you get backspin on a golf ball",
+    "how to backspin golf ball",
+    "how to get backspin on the golf ball"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 12,
+   "keyword": "what are golf balls made of",
+   "hub": "Balls",
+   "cluster_volume": 2720,
+   "avg_kd": 15,
+   "secondary": [
+    "what is a golf ball made of",
+    "how are golf balls made",
+    "how golf ball is made",
+    "how is golf ball made",
+    "where are golf balls made"
+   ],
+   "status": "queued"
+  },
+  {
+   "order": 13,
+   "keyword": "what is a cadet golf glove",
+   "hub": "Shoes & apparel",
+   "cluster_volume": 2150,
+   "avg_kd": 12,
+   "secondary": [
+    "cadet golf glove",
+    "what does cadet mean in golf gloves",
+    "what does cadet mean golf glove",
+    "what is cadet golf glove",
+    "what does cadet mean for golf gloves"
+   ],
+   "status": "queued"
+  }
+ ]
+}
