@@ -9,7 +9,10 @@ import re
 # target slug -> pattern for natural anchor text (case-insensitive, whole words)
 TERMS = {
     "best-golf-clubs-for-women": r"women's golf clubs|women's clubs|women's sets?|clubs for women|ladies flex|female golfers?|women golfers?",
-    "best-golf-simulator-for-home": r"home golf simulators?|golf simulators?|simulators?|practi[sc]e at home|practi[sc]ing at home|indoor golf",
+    "best-golf-simulator-for-home": r"home golf simulators?|golf simulators?|simulators?|indoor golf",
+    "how-to-practice-golf-at-home": r"practi[sc]e golf at home|practi[sc]ing golf at home|practi[sc]e at home|practi[sc]ing at home|home practice",
+    "how-to-stop-topping-the-golf-ball": r"topping the (?:golf )?ball|topped shots?|top the ball|topping",
+    "golf-etiquette-for-beginners": r"golf etiquette|etiquette|unwritten rules",
     "how-to-fix-a-slice": r"slices?|slicing",
     "how-to-hold-a-golf-club": r"golf grip|your grip|grip the club|hold the club|hold a golf club|grip pressure",
     "how-to-swing-a-golf-club": r"golf swing|your swing",

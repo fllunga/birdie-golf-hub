@@ -39,6 +39,8 @@ A complete beginner set covers this and comes with a bag. See [the best golf clu
 - Hit with a purpose: pick a target for every ball.
 - Spend at least half your time on chipping and putting. That's where most strokes are.
 
+Topping the ball is the most common early miss; our guide on [how to stop topping the golf ball](../how-to-stop-topping-the-golf-ball/index.html) fixes it, and [how to practice golf at home](../how-to-practice-golf-at-home/index.html) gives you a simple weekly plan between range visits.
+
 Between range visits you can keep improving with a [golf net](../../gear/best-golf-nets/index.html) in the garden, or build a [golf simulator for home](../../gear/best-golf-simulator-for-home/index.html) when you're ready to practise indoors all year.
 
 ## Step 4: Play your first holes
@@ -54,6 +56,8 @@ Expect 18 holes to take around four hours; here's [how long a round of golf take
 - Shout "fore" if your ball heads towards anyone.
 - Repair pitch marks on the green and replace divots.
 - Check the course dress code. Here's [what to wear golfing](../what-to-wear-golfing/index.html).
+
+Our full guide to [golf etiquette for beginners](../golf-etiquette-for-beginners/index.html) covers safety, ready golf, caring for the course and what to do on the green.
 
 Etiquette starts before you tee off: check the [dress code](../what-to-wear-golfing/index.html), and if you're joining a club event, a [scramble](../../rules/golf-scramble/index.html) is the friendliest format.
 
@@ -102,6 +106,8 @@ These are typical figures. A busy Saturday morning can add an hour, and you can 
 - **Looking for lost balls.** The rules allow up to 3 minutes per search.
 - **Walking vs riding.** Walking adds a little time on spread-out courses.
 - **Beginners in the group**, which is fine if they use ready golf.
+
+Most of these come down to etiquette; see [golf etiquette for beginners](../golf-etiquette-for-beginners/index.html) for the habits that keep a round moving.
 
 ## How to play faster
 
@@ -294,6 +300,8 @@ Keep turning through to a balanced finish: chest facing the target, weight on th
 - **No weight shift,** staying on the back foot at impact.
 - **Slicing.** If your ball curves right, read [how to fix a slice](../how-to-fix-a-slice/index.html).
 
+If the ball keeps skidding along the ground, see [how to stop topping the golf ball](../how-to-stop-topping-the-golf-ball/index.html) for the causes and three simple drills.
+
 The right gear helps as you learn: a [forgiving beginner set](../../gear/best-golf-clubs-for-beginners/index.html), soft [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) and grippy [golf shoes](../../gear/best-golf-shoes-for-beginners/index.html) that keep your feet planted. If your swing is slower, try the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) and [low-compression balls](../../gear/best-golf-balls-for-seniors/index.html).
 
 ## Practise at home
@@ -335,6 +343,8 @@ The bigger the gap between face and path, the bigger the curve.
 
 ### 1. Strengthen your grip
 Turn both hands slightly to the right on the grip so you can see three knuckles on your left hand. This makes it easier to close the clubface. [Grip guide](../how-to-hold-a-golf-club/index.html).
+
+Many of the same habits, such as standing up through the swing, also cause topped shots; see [how to stop topping the golf ball](../how-to-stop-topping-the-golf-ball/index.html).
 
 ### 2. Check your aim
 Many slicers aim left to allow for the slice, which makes the out-to-in path worse. Lay an alignment stick at your feet, parallel to the target line.
@@ -413,6 +423,8 @@ Once your outfit is sorted, the next question is usually equipment. Our guide to
 - Comfortable shoes matter most. You'll walk several miles over 18 holes.
 - Carry a glove for your lead hand; it helps your grip.
 
+Dress codes are only one part of fitting in; our guide to [golf etiquette for beginners](../golf-etiquette-for-beginners/index.html) covers safety, pace of play and behaviour on the green.
+
 ## Don't forget the bag
 
 A [lightweight stand bag](../../gear/best-lightweight-golf-bags/index.html) with a waterproof pocket for layers makes walking rounds much easier.
@@ -423,3 +435,314 @@ If you're still choosing one, compare [cart bags and stand bags](../../gear/best
        ("Do I need golf shoes?","Not to start. Many public courses allow clean trainers, but golf shoes give better grip on wet grass and slopes."),
        ("Can women wear sleeveless tops golfing?","At most courses, yes, as long as the top has a collar or is a golf-style mock neck. Check the club's dress code.")],
  related=[21,22,2,13])
+
+page(id=31, sec="how-to", slug="how-to-stop-topping-the-golf-ball", type="article", date="2026-12-29",
+ title="How to stop topping the golf ball: causes, fixes and drills",
+ desc="How to stop topping the golf ball: the five common causes, simple setup fixes and three drills that help you hit down through the ball and make solid contact.",
+ photo="Photo: golfer hitting an iron shot from the fairway",
+ answer="Here is how to stop topping the golf ball: **keep your posture through the swing, set the ball in the right place and hit down on your irons instead of trying to lift the ball.** A topped shot happens when the bottom of your swing arc is too high or too far behind the ball, so the clubface strikes the top half of the ball and it skids along the ground.",
+ body="""
+## What a topped shot is
+
+You top the ball when the leading edge of the club hits the ball above its equator. The ball rolls or bounces a short way instead of flying. Topping is one of the most common golf mishits for beginners, and the good news is that it almost always comes from a handful of fixable habits.
+
+## The five most common causes
+
+| Cause | What it looks like | Quick fix |
+| --- | --- | --- |
+| Standing up through the swing | Your chest and head rise as you swing down | Keep your chest over the ball until after impact |
+| Trying to lift the ball | Wrists flick upward at impact (a "scoop") | Let the club's loft do the lifting; hit down with irons |
+| Weight stuck on the back foot | You fall backward at the finish | Finish with most of your weight on your front foot |
+| Ball too far forward | The club reaches the bottom of its arc before the ball | Move irons back toward the middle of your stance |
+| Tension and straight, stiff arms | Arms pull in and shorten the swing | Relax your grip pressure and let your arms extend |
+
+### 1. Losing your posture
+
+At address you bend forward from the hips. If you straighten up during the downswing, your hands and club rise too, often by an inch or two, which is enough to catch the top of the ball. Many golf beginners stand up because they want to see where the ball goes, which is the reason so many shots get topped. Keep your eyes on the back of the ball until it's gone.
+
+### 2. Trying to help the ball into the air
+
+This is the big one. Irons have loft built in, so the ball goes up when you hit **down** on it. When you try to scoop it up, the club starts rising before it reaches the ball. With an iron, the club should meet the ball first and then brush the turf just in front of it.
+
+### 3. Weight hanging back
+
+If your weight stays on your back foot, the low point of your swing moves behind the ball. The club either hits the ground first (a fat shot) or bounces up into the top of the ball. A good finish has your belt buckle facing the target and your back heel off the ground.
+
+### 4. Ball position
+
+Ball position moves the low point of your swing relative to the ball:
+
+- **Wedges and short irons:** middle of your stance
+- **Mid irons:** just forward of middle
+- **Hybrids and fairway woods:** a ball or two forward of middle
+- **Driver:** off the inside of your front heel
+
+If you play irons too far forward, the club is already rising when it reaches the ball. That's a classic way to top the ball even with an otherwise good swing.
+
+### 5. Tension
+
+A death grip shortens your arms and pulls the club up through impact. On a 1 to 10 scale, hold the club at about a 4 or 5, firm enough to control it, loose enough to swing freely. See [how to hold a golf club](../how-to-hold-a-golf-club/index.html) for the grip itself.
+
+## Three drills to stop topping the ball
+
+**Towel drill.** Lay a towel on the ground about a hand's width behind the ball. Hit the ball without touching the towel. This trains you to move your low point forward and strike down, which will help you stop topping irons and wedges.
+
+**Line drill.** At the range, or in your garden with foam balls, draw a line with chalk or spray paint (or lay a club down) and practise brushing the grass on the target side of the line. Then put a ball on the line. Your divot or brush mark should start at the line, not behind it.
+
+**Feet-together drill.** Hit half swings with your feet almost touching. You can't sway or fall back without losing balance, so you learn to rotate and stay centred over the ball.
+
+## Topping your driver or fairway woods
+
+Woods are a little different because you sweep them rather than hit down:
+
+- **Driver:** tee it so about half the ball sits above the top of the clubface, play it off your front heel, and feel like you swing slightly up through it. A tee that's too low is a common cause of topped drives.
+- **Fairway woods and hybrids:** sweep the ball off the turf with a shallow swing. Don't try to lift it, and don't chop down steeply either.
+
+## When to get help
+
+If you're still hitting topped shots after a few range sessions, book one golf lesson. A coach can spot whether it's posture, weight or ball position in a few swings and help you correct it, which is faster than guessing. Many of the same habits cause slices too, so it's worth reading [how to fix a slice](../how-to-fix-a-slice/index.html) next.
+
+For the full swing from setup to finish, start with our pillar guide, [how to swing a golf club](../how-to-swing-a-golf-club/index.html).
+""",
+ faqs=[("Why do I keep topping the golf ball?","Usually because you stand up during the downswing, try to lift the ball into the air, or leave your weight on your back foot. All three raise the bottom of your swing above the ball."),
+       ("Should I keep my head down to stop topping?","Keep your eyes on the ball until it's gone, but don't force your chin into your chest. What matters more is keeping your chest over the ball and your posture steady."),
+       ("Is it better to top the ball or hit it fat?","Neither is good, but a topped shot often still runs forward, while a fat shot can travel only a few yards. Both have the same root causes and the same fixes."),
+       ("Why do I top my driver but not my irons?","Most often the tee is too low, the ball is too far back in your stance, or you're swinging down too steeply. Tee it higher, play it off your front heel and sweep up through it.")],
+ related=[16,17,15,2])
+
+page(id=32, sec="how-to", slug="how-to-practice-golf-at-home", type="article", date="2026-12-29",
+ title="How to practice golf at home: drills, space and gear",
+ desc="How to practice golf at home without a range: putting, chipping and swing drills, how much space you need, what gear is worth buying and a weekly plan.",
+ photo="Photo: golfer practising chip shots on a mat in a living room",
+ answer="The easiest way to learn how to practice golf at home is to start with **putting drills on a carpet or mat, chipping into a target with foam balls, and slow-motion swing drills in front of a mirror.** If you have more space, a hitting net and mat let you make full swings, and a launch monitor shows how far each shot would have gone. Fifteen focused minutes a day beats one long session a week.",
+ body="""
+## Why practice golf at home?
+
+Most golfers only reach the range or course once or twice a week, which isn't enough repetition to change a habit. Short home practice sessions fill that gap. Five days of 15 minutes adds up to more focused work than one long range visit, and you can practice golf at home without booking a tee time, paying for range balls or worrying about the weather.
+
+Home practice is best for the parts of the game that don't need full ball flight: putting, chipping, your grip and setup, and the positions in your swing. Those are exactly the areas where most beginners lose strokes, so time spent on them at home makes your game better quickly.
+
+## Set up a home practice space
+
+You don't need a dedicated room. A good home golf practice area can be:
+
+- **A hallway or rug** for putting, with a putting mat if your floor is uneven
+- **A corner of the lounge** for slow swings and setup work in front of a mirror or window
+- **A garage, patio or garden** for chipping and full swings into a net
+- **A spare room** for a [launch monitor](../../gear/best-budget-launch-monitors/index.html) or simulator if you get serious
+
+Keep your practice gear set out and ready. If you have to unpack a net and dig out balls every time, you'll practice less. A putter by the door and a few foam balls in a basket make it easy to sneak in ten minutes.
+
+## What you can practice at home
+
+| Skill | Space needed | Gear | Cost |
+| --- | --- | --- | --- |
+| Putting | A hallway or rug | Putter, balls, a cup or coin | Low |
+| Chipping | A room or garden | Foam or plastic balls, a target | Low |
+| Swing basics | Room to swing a club | Mirror, alignment sticks | Low |
+| Full swings | Garage, patio or garden | Net, hitting mat | Medium |
+| Distance and data | As above | Launch monitor | Medium to high |
+| Simulated rounds | Garage or spare room | Simulator setup | High |
+
+## Putting drills
+
+Putting is the easiest part of golf to practise indoors, and it's where beginners lose the most strokes.
+
+- **Gate drill:** place two tees or pencils just wider than your putter head and putt through them without touching either. This trains a square, centred stroke.
+- **Coin drill:** putt at a coin from 1 to 2 metres. Hitting a small target makes the real hole feel huge.
+- **Ladder drill:** putt balls to stop at 1, 2 and 3 metres in turn. Distance control matters more than line on long putts.
+- **Ten in a row:** hole ten short putts in a row on a mat. Start again if you miss.
+
+## Chipping drills
+
+Use foam or plastic practice balls indoors. They fly true for short shots and won't break anything.
+
+- **Basket drill:** chip into a laundry basket or bucket from different distances.
+- **Landing spot drill:** put a towel down as your landing spot and try to land every ball on it. Good chippers pick a landing spot, not the hole.
+- **One-hand drill:** hit a few chips with just your lead hand to feel the club leading through impact.
+
+## Swing drills without a ball
+
+- **Mirror work:** check your grip, posture and ball position in a mirror or a phone video.
+- **Slow-motion swings:** swing at a quarter of your normal speed and hold your finish for three seconds. Slow swings build good positions faster than fast ones.
+- **Alignment sticks:** lay one along your toe line and one along the target line to train your setup.
+- **Pause at the top:** swing to the top of your backswing, pause, then swing through. This stops you rushing the downswing and helps you arrive at impact in a better position, which carries straight into your game.
+
+See [how to swing a golf club](../how-to-swing-a-golf-club/index.html) for the positions to practise.
+
+## Full swings into a net
+
+A net lets you hit real balls with every club. Before you buy one, check your space:
+
+- **Ceiling height:** measure your own swing. Many golfers need around 9 to 10 feet to swing a driver freely indoors; outdoors, height doesn't matter.
+- **Width:** leave room to swing without hitting walls or furniture, and stand to the side of anything breakable.
+- **Depth:** allow room for the mat, your swing and the net's depth, with a gap so the net doesn't billow into a wall.
+- **Mat:** always hit off a proper hitting mat. Hard floors and thin rugs jar your wrists and damage clubs.
+
+We compare tested options in [the best golf nets](../../gear/best-golf-nets/index.html).
+
+## Adding data: launch monitors and simulators
+
+A net tells you how solid the strike felt; a launch monitor tells you the numbers, such as ball speed, launch and carry distance. Budget models are good enough to track progress. A full simulator adds a screen and lets you play virtual courses, but costs much more and needs a dedicated space.
+
+- [Best budget launch monitors](../../gear/best-budget-launch-monitors/index.html)
+- [Best golf simulator for home](../../gear/best-golf-simulator-for-home/index.html)
+
+## Get feedback on every session
+
+The biggest risk when you practice golf at home is grooving the wrong move. Without a coach or ball flight, you need another way to check your work:
+
+- **Film your swing** on your phone from face-on and down the line. Compare your setup, backswing and impact position with the positions in a good swing.
+- **Use a mirror** to check that your posture and ball position look the same every time you set up.
+- **Watch the strike** on a hitting mat. A mark behind the ball means you're hitting it fat; a scuff on the top of the ball means you're catching it thin. Our guide on [how to stop topping the golf ball](../how-to-stop-topping-the-golf-ball/index.html) explains both.
+- **Track your numbers** with a launch monitor once you want real distances, so you can see whether your practice is working.
+
+Good feedback turns a vague feel into something you can measure and improve.
+
+## Common home practice mistakes
+
+- **Hitting balls without a plan.** Pick one skill per session and stop when you've done it well.
+- **Only working on the full swing.** Putting and chipping will lower your scores faster.
+- **Swinging too fast.** Slow, deliberate swings teach your body the right positions; speed comes later.
+- **Skipping the warm-up.** Loosen up your back and shoulders before you swing, as you would at the course.
+- **Never checking your work.** Without feedback, home practice can make bad habits stronger.
+
+## A simple weekly plan
+
+| Day | 15-minute session |
+| --- | --- |
+| Monday | Putting: gate drill and ten in a row |
+| Tuesday | Swing: mirror setup check and slow-motion swings |
+| Wednesday | Chipping: landing spot drill |
+| Thursday | Putting: ladder drill for distance control |
+| Friday | Full swings into a net, or swing drills if you don't have one |
+| Weekend | Play or go to the range and use what you practised |
+
+## Stay safe
+
+- Check the space around you before every swing, especially for children and pets.
+- Use foam balls for chipping indoors; real balls ricochet.
+- Warm up with a few gentle swings, as you would before a round.
+
+Practising golf at home works best alongside time on a real course, where you can see how your work at home carries over to your game. If you're just getting started, read [how to start playing golf](../how-to-start-playing-golf/index.html).
+""",
+ faqs=[("Can you really get better at golf by practising at home?","Yes. Putting, chipping, setup and swing positions can all be improved at home, and those are where most beginners lose strokes. You'll still need range or course time to see full ball flight."),
+       ("What's the best thing to practise at home?","Putting. It's about four in every ten strokes for most golfers, needs almost no space and improves quickly with short daily sessions."),
+       ("How high does a ceiling need to be to swing a golf club indoors?","It depends on your height and swing. Many golfers need around 9 to 10 feet for a driver. Make slow practice swings with each club before hitting balls."),
+       ("Do I need a launch monitor to practise at home?","No. A net and mat are enough to groove your swing. A launch monitor is useful once you want to track distances and progress.")],
+ related=[2,16,28,29])
+
+page(id=33, sec="how-to", slug="golf-etiquette-for-beginners", type="article", date="2026-12-29",
+ title="Golf etiquette for beginners: the unwritten rules",
+ desc="Golf etiquette for beginners: safety, pace of play, caring for the course, behaviour on the green and dress codes, so you feel confident on your first round.",
+ photo="Photo: four golfers on a green watching a putt",
+ answer="Golf etiquette for beginners comes down to three things: **keep everyone safe, keep up with the group in front, and leave the course as you found it.** You don't need to know every rule to play your first round. Be ready when it's your turn, stay quiet while others play, repair your marks and you'll be welcome anywhere.",
+ body="""
+## Why golf etiquette matters
+
+Golf etiquette is the set of habits that keeps everyone safe, keeps the game moving and protects the golf course for the next group. Most of it isn't written in the Rules of Golf, which is why it can feel like a secret code when you're new. The good news is that other golfers don't expect you to know everything on your first round. They do expect you to be safe, to keep up and to look after the course, and if you do those three things you'll always be welcome.
+
+## Safety first
+
+- **Shout "Fore!"** loudly if your ball is heading toward anyone. If you hear it, cover your head and turn away.
+- **Don't hit until the group in front is out of range.** If you're not sure, wait.
+- **Stand clear when others swing:** off to the side and slightly behind them, never in front of or directly behind the ball.
+- **Make practice swings away from people,** and watch for stones or twigs when you swing.
+
+## On the tee box
+
+The tee box is where most first-time nerves kick in, so it helps to know the routine before you get there.
+
+- **Who hits first:** on the first tee, any player can go first. After that, the golfer with the best score on the previous hole has "the honour" and hits first. In casual rounds, ready golf is fine.
+- **Tee between the markers.** Your ball must be teed level with or behind the two tee markers, and no more than two club lengths back.
+- **Pick the right tees.** Play from the tees that suit your game, usually the forward or middle tees for beginners. Longer tees make the round slower for everyone.
+- **Stand still and stay quiet** while another player hits, and stand where they can't see you moving.
+- **Watch every shot** so you can help find balls that go astray. Golfers appreciate a playing partner who keeps an eye on their ball.
+
+## Pace of play
+
+Slow play is the most common complaint on golf courses. You don't need to be good to play quickly.
+
+- **Play ready golf.** In casual rounds, whoever is ready hits, rather than waiting strictly for the player furthest from the hole.
+- **Be ready when it's your turn:** choose your club and read your putt while others play. The Rules of Golf recommend making each stroke within about 40 seconds of it being your turn.
+- **Limit your search.** You have three minutes to look for a lost ball. Carry spare balls in your pocket.
+- **Pick up when it's not your day on the golf course.** Many beginners set a limit, such as double par, then pick up and move to the next hole.
+- **Keep up with the group ahead,** not just ahead of the group behind. If you fall a hole behind, let faster groups play through.
+- **Leave the green as soon as you've finished the hole** and write down scores at the next tee.
+
+## Take care of the course
+
+- **Repair your pitch mark** (the dent your ball makes when it lands on the green) with a repair tool.
+- **Replace or fill your divots** on the fairway, using the sand-and-seed mix if the course provides one.
+- **Rake bunkers** after you play out of them, including your footprints.
+- **Follow cart rules.** Keep carts off greens and tees, and obey signs such as "cart path only" or the "90-degree rule" (drive on the path, then turn straight across to your ball).
+
+## On the green
+
+- **Don't walk on another player's putting line,** the path between their ball and the hole.
+- **Mark your ball** with a coin or marker if it's in someone's way, and ask before moving it a putter-head's length aside.
+- **Stand still and stay quiet** while others putt, and keep your shadow off their line.
+- **The flagstick can stay in.** Since 2019 you can putt with it in or out. Agree with your group and handle it carefully.
+- **Don't drop your bag on the green,** and keep carts and trolleys off it.
+
+## Dress codes and phones
+
+Many courses require collared shirts and tailored trousers or shorts, and ban denim. Golf shoes or flat-soled trainers protect the greens. Check the course website before you go. Our guide to [what to wear golfing](../what-to-wear-golfing/index.html) covers the details.
+
+Keep your phone on silent, take calls away from the group, and be careful with music on speaker; some golf courses don't allow it, and many golfers want a quiet round.
+
+## Before and after the round
+
+- **Arrive 20 to 30 minutes early** to check in, warm up and get to the first tee on time.
+- **Introduce yourself** if you're paired with strangers, and tell them you're new. Most golfers are happy to help a beginner who plays at a good pace.
+- **Shake hands** with your playing partners on the last green.
+- **Settle up** any friendly bets and thank the starter or marshal.
+
+## Golf cart etiquette
+
+If you ride in a golf cart, a few simple habits keep the course in good shape and the round moving:
+
+- **Drop your partner at their ball,** then drive to yours, rather than both waiting at each shot.
+- **Take two or three clubs** with you when the cart has to stay on the path, so you don't have to walk back.
+- **Park beside or behind the green,** on the side nearest the next tee, never in front of it.
+- **Drive slowly and quietly** near tees and greens, and never stop while another golfer is hitting.
+
+## Etiquette at the driving range and practice green
+
+The same courtesy applies before you tee off. At the range, hit only from your own bay, wait until everyone has stopped hitting before you walk out, and don't give swing lessons to strangers. On the practice green, use one or two balls, putt to holes no one else is using and don't chip onto it unless signs allow it.
+
+## Common golf etiquette mistakes beginners make
+
+- **Taking too many practice swings.** One or two is plenty; more slows down everyone behind you.
+- **Hitting into the group in front.** Always wait until they're well out of range, even if they're slow.
+- **Walking across putting lines** on the green.
+- **Leaving the bag in front of the green,** which means walking back for it after you putt out and holding up the group behind.
+- **Forgetting to repair pitch marks and divots,** which damages the course for every golfer who follows.
+- **Getting angry.** Bad shots happen to every golfer. Laugh, move on to your next shot and enjoy the game.
+
+## Your first round: a quick etiquette checklist
+
+If you only remember a few things on your first time out, make it these:
+
+1. Book a quiet tee time, such as a weekday afternoon, so you don't feel rushed.
+2. Arrive early enough to check in at the pro shop and hit a few putts.
+3. Tell your playing partners you're new. Most golfers want to help.
+4. Make sure the group ahead is out of range before you hit.
+5. Keep your shots moving: be ready to hit when it's your turn.
+6. Repair your marks and rake bunkers as you go round the course.
+7. Shake hands, say thank you and enjoy the time on the golf course.
+
+Etiquette on the golf course is less about strict rules and more about being considerate. Follow this list and you'll fit in on any course.
+
+## Scoring etiquette
+
+Keep your own score honestly, count every stroke and penalty, and confirm scores at the end of each hole or the next tee. If you're not sure of a rule, ask your group or play two balls and check later. Our [golf terms](../../rules/golf-terms/index.html) glossary explains the scoring words you'll hear.
+
+Good golf etiquette takes no time to learn and makes every round better for you and the people you play with. New to the game altogether? Start with [how to start playing golf](../how-to-start-playing-golf/index.html).
+""",
+ faqs=[("What is the most important rule of golf etiquette?","Safety, followed closely by pace of play. Never hit when someone could be in range, and keep up with the group in front of you."),
+       ("Is it rude to play slowly as a beginner?","Being slow isn't about skill. Be ready when it's your turn, limit ball searches, pick up when you reach your stroke limit and let faster groups through, and nobody will mind that you're new."),
+       ("Can I leave the flagstick in when putting?","Yes. Under the Rules of Golf since 2019 you can putt with the flagstick in or out. Agree with your group which you prefer."),
+       ("What does ready golf mean?","Ready golf means whoever is ready plays first, instead of waiting for the player furthest from the hole. It's encouraged in casual and stroke play rounds to keep the pace up.")],
+ related=[2,18,13,1])
+

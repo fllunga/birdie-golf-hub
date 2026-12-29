@@ -439,6 +439,8 @@ Teams are usually four players, sometimes two or three.
 
 These vary by event, so always check the local rules sheet.
 
+The usual courtesies still apply in a scramble; see [golf etiquette for beginners](../../how-to/golf-etiquette-for-beginners/index.html).
+
 Most clubs also expect players to follow the usual [dress code](../../how-to/what-to-wear-golfing/index.html) at scramble events, even social ones.
 
 - **Minimum drives:** each player's drive must be used a set number of times, often 2 to 4 times per round, so the long hitter can't take every tee shot.

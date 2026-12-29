@@ -26,7 +26,7 @@ SECTIONS = {"rules": ("Rules & terms", "Scoring, rules and golf language explain
             "how-to": ("How-to", "Your first steps in golf: starting out, swing basics, etiquette and your first round."),
             "gear": ("Gear guides", "Honest buying guides for beginner-friendly clubs, balls, bags, shoes and practice gear.")}
 P = {p["id"]: p for p in PAGES}
-assert len(P) == 30, len(P)
+assert len(P) == len(PAGES), len(P)
 
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT)

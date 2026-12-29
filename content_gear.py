@@ -33,6 +33,8 @@ page(id=3, sec="gear", slug="best-golf-clubs-for-beginners", type="gear",
 - **A high-lofted, forgiving driver:** see [best driver for beginners](../best-driver-for-beginners/index.html).
 - **The right shaft flex:** most beginners suit regular flex; slower swingers should consider senior or ladies flex.
 
+Forgiving clubs help, but if you keep catching the top half of the ball, the fix is usually in your swing: here's [how to stop topping the golf ball](../../how-to/how-to-stop-topping-the-golf-ball/index.html).
+
 Pair forgiving clubs with soft [golf balls for beginners](../best-golf-balls-for-beginners/index.html) or, for slower swings, [low-compression balls for seniors](../best-golf-balls-for-seniors/index.html).
 
 ## Complete set, half set or used?
@@ -757,6 +759,8 @@ page(id=28, sec="gear", slug="best-golf-nets", type="gear",
 
 Allow roughly **10 to 12 ft of width**, enough depth for the net plus a few feet between you and the netting, and enough height for a full swing with your driver. Measure before you buy.
 
+Once your net is set up, use our guide on [how to practice golf at home](../../how-to/how-to-practice-golf-at-home/index.html) for drills and a weekly plan.
+
 ## Hitting mats matter as much as the net
 
 Cheap, thin mats hurt your wrists and hide fat shots. Look for a mat that lets you tee up a driver and accepts a real tee.
@@ -803,6 +807,8 @@ page(id=29, sec="gear", slug="best-budget-launch-monitors", type="gear",
 - **Ball speed and club speed:** show how efficiently you're hitting the ball.
 - **Launch angle:** too low or too high costs distance.
 - **Direction and spin axis:** help you see whether you [slice](../../how-to/how-to-fix-a-slice/index.html).
+
+For drills to pair with your numbers, see [how to practice golf at home](../../how-to/how-to-practice-golf-at-home/index.html).
 
 ## How much space you need
 
@@ -1066,6 +1072,8 @@ The best golf simulator packages are clear about which parts are available separ
 ## Do golf simulators improve your game?
 
 Yes, if you use them well. Golf simulators give you instant feedback on every shot, so you can see how changes to your swing affect ball flight and performance. The best practice is short and focused: pick one thing to work on, hit 30 to 50 balls with a purpose, and check the data.
+
+If you're not ready for a simulator yet, our guide on [how to practice golf at home](../../how-to/how-to-practice-golf-at-home/index.html) shows how much you can improve with just a putter, foam balls and a net.
 
 Simulators are especially good for learning your distances with each club, improving contact and working on your club path. They're less helpful for the short game around the green, so keep visiting the course or a short-game area too. Many pro coaches now teach indoors with launch monitors for exactly this reason: the data makes it easier to see what's really happening.
 
