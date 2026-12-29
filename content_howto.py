@@ -239,6 +239,8 @@ There's no "correct" choice. Pick the one that feels secure and lets the hands w
 - **Squeezing too hard,** which kills clubhead speed.
 - **Hands drifting apart** on the grip.
 
+Squeezing too hard is also a common reason beginners top the ball; see [how to stop topping the golf ball](../how-to-stop-topping-the-golf-ball/index.html) for the fix.
+
 You can practise your grip at home in front of a mirror, and once it feels natural, check it with real shots into a [golf net](../../gear/best-golf-nets/index.html) or on a [home golf simulator](../../gear/best-golf-simulator-for-home/index.html).
 
 ## Putting grips are different
@@ -527,7 +529,7 @@ Many of the same habits cause slices too, so [how to fix a slice](../how-to-fix-
        ("Why do I top my driver but not my irons?","Most often the tee is too low, the ball is too far back in your stance, or you're swinging down too steeply. Tee it higher, play it off your front heel and sweep up through it.")],
  related=[16,17,15,2])
 
-page(id=32, sec="how-to", slug="how-to-practice-golf-at-home", type="article", date="2026-12-29",
+page(id=32, sec="how-to", slug="how-to-practice-golf-at-home", type="article", date="2027-01-01",
  title="How to practice golf at home: drills, space and gear",
  desc="How to practice golf at home without a range: putting, chipping and swing drills, how much space you need, what gear is worth buying and a weekly plan.",
  photo="Photo: golfer practising chip shots on a mat in a living room",
@@ -650,7 +652,7 @@ Practising golf at home works best alongside time on a real course, where you ca
        ("Do I need a launch monitor to practise at home?","No. A net and mat are enough to groove your swing. A launch monitor is useful once you want to track distances and progress.")],
  related=[2,16,28,29])
 
-page(id=33, sec="how-to", slug="golf-etiquette-for-beginners", type="article", date="2026-12-29",
+page(id=33, sec="how-to", slug="golf-etiquette-for-beginners", type="article", date="2027-01-05",
  title="Golf etiquette for beginners: the unwritten rules",
  desc="Golf etiquette for beginners: safety, pace of play, caring for the course, behaviour on the green and dress codes, so you feel confident on your first round.",
  photo="Photo: four golfers on a green watching a putt",

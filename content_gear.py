@@ -765,6 +765,8 @@ Once your net is set up, use our guide on [how to practice golf at home](../../h
 
 Cheap, thin mats hurt your wrists and hide fat shots. Look for a mat that lets you tee up a driver and accepts a real tee.
 
+A good mat also shows where the club meets the ground, which helps if you're working on [how to stop topping the golf ball](../../how-to/how-to-stop-topping-the-golf-ball/index.html).
+
 ## Safety tips
 
 - Use **real balls** only with a well-built net and side barriers.

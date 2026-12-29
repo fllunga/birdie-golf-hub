@@ -7,6 +7,15 @@ import content_howto, content_gear  # noqa: registers pages
 import glob
 from photos import figure, P as PHOTOS, abs_src
 import linking
+# ---------- scheduled publishing: pages dated in the future stay off the site until their day (SAST) ----------
+_TODAY = (_dt.datetime.utcnow() + _dt.timedelta(hours=2)).date().isoformat()
+_SCHEDULED = {p["slug"] for p in PAGES if p.get("date", "0000") > _TODAY}
+if _SCHEDULED:
+    PAGES[:] = [p for p in PAGES if p["slug"] not in _SCHEDULED]
+    for _p in PAGES:  # unlink mentions of not-yet-published pages, keep the words
+        _p["body"] = re.sub(r"\[([^\]]+)\]\([^)]*(?:" + "|".join(map(re.escape, _SCHEDULED)) + r")/index\.html\)", r"\1", _p["body"])
+        _p["related"] = [i for i in _p["related"]]
+    print("scheduled (not yet live):", ", ".join(sorted(_SCHEDULED)))
 # link the first mention of every topic that has its own page (see linking.py)
 _AUTO_LINKS = linking.autolink(PAGES)
 RES = {}
