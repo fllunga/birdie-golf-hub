@@ -90,8 +90,20 @@ def autolink(pages):
         p["body"] = "\n".join(lines)
     return added
 
-def audit(pages, min_in=5, min_in_money=8):
+def minimums(n):
+    """Skill table (niche-site-builder Phase 2): minimums grow with the site."""
+    if n > 100:
+        return 10, max(20, n // 10)
+    if n > 30:
+        return 8, 15
+    return 5, 8
+
+
+def audit(pages, min_in=None, min_in_money=None):
     by = {p["slug"]: p for p in pages}
+    auto_in, auto_money = minimums(len(pages))
+    min_in = min_in or auto_in
+    min_in_money = min_in_money or auto_money
     inc = {s: set() for s in by}
     out = {}
     for p in pages:

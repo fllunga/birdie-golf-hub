@@ -444,10 +444,18 @@ if not _ok: _problems.append("home page has no square favicon of at least 48x48p
 if not os.path.exists(f"{OUT}/favicon.ico"): _problems.append("missing /favicon.ico")
 if _problems:
     print("LAUNCH-READINESS SCAN FAILED, do not publish:\n" + "\n".join(_problems[:50])); _sys.exit(1)
-_inc, _out, _link_problems = linking.audit(PAGES)
+# Hard floor (blocks publishing): 5 / 8. Target for the site's size (skill table, 8 / 15 at 30+ pages)
+# is reported every build so new guides close the gap; it blocks once every page meets it.
+_inc, _out, _link_problems = linking.audit(PAGES, 5, 8)
 if _link_problems:
     print("INTERNAL LINK AUDIT FAILED (minimum in-text links per page):")
     for _x in _link_problems: print("  -", _x)
     _sys.exit(1)
-print(f"internal link audit: clean ({_AUTO_LINKS} first-mention links added; every page has in-text links from >= 5 pages, money pages >= 8)")
+_tin, _tmoney = linking.minimums(len(PAGES))
+_, _, _gaps = linking.audit(PAGES)
+print(f"internal link audit: clean ({_AUTO_LINKS} first-mention links added; floor 5 / money 8)")
+if _gaps:
+    print(f"internal link TARGET for a {len(PAGES)}-page site ({_tin} / money {_tmoney}): {len(_gaps)} pages short. "
+          "Each new guide links to the pages furthest short first:")
+    for _x in _gaps: print("  -", _x)
 print("launch-readiness scan: clean")

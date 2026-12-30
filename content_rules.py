@@ -40,7 +40,7 @@ A **hole-in-one** (or **ace**) is holing your tee shot. On a par 3 that is also 
 - **Chip**: a short, low shot onto the green from just off it.
 - **Pitch**: a higher, softer short shot.
 - **Putt**: a rolling stroke on the green.
-- **Slice**: for a right-hander, a shot that curves sharply right. [Here's how to fix it](../../how-to/how-to-fix-a-slice/index.html).
+- **Slice**: for a right-hander, a shot that curves sharply right. Here's [how to fix a slice](../../how-to/how-to-fix-a-slice/index.html).
 - **Hook**: the opposite, curving sharply left.
 - **Fade** and **draw**: gentle, controlled versions of a slice and a hook.
 - **Divot**: the piece of turf your club takes. Replace it or fill it with sand.
@@ -63,7 +63,7 @@ Good etiquette is also about [pace of play](../../how-to/how-long-does-golf-take
 ## Handicap words
 
 - **Handicap Index**: a number showing your playing ability. [Full guide to golf handicaps](../golf-handicap/index.html).
-- **Scratch golfer**: someone with a handicap of zero. [What it takes](../scratch-golfer/index.html).
+- **Scratch golfer**: someone with a handicap of zero. Here's what it takes to become a [scratch golfer](../scratch-golfer/index.html).
 - **Course Rating** and **Slope Rating**: how hard a course is for a scratch golfer, and how much harder it plays for everyone else.
 
 A [scratch golfer](../scratch-golfer/index.html) plays to a handicap of zero; see [what a good golf score is](../good-golf-score/index.html) for the rest of us.

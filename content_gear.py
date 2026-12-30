@@ -500,7 +500,7 @@ Swing speed naturally drops, so the goal is to get the ball in the air easily an
 
 ## Is a senior shaft right for you?
 
-As a rough guide, if your driver swing speed is around 75 to 85 mph, senior flex usually suits you. Below that, ladies flex may help. [See the flex chart](../best-driver-for-beginners/index.html).
+As a rough guide, if your driver swing speed is around 75 to 85 mph, senior flex usually suits you. Below that, ladies flex may help. The flex chart in our [best driver for beginners](../best-driver-for-beginners/index.html) guide matches swing speed to shaft.
 
 Many senior women find a ladies flex shaft easiest of all; our guide to the [best golf clubs for women](../best-golf-clubs-for-women/index.html) explains how ladies, senior and regular flex compare.
 
@@ -681,11 +681,11 @@ If you're buying for a woman golfer, many of the [best golf clubs for women](../
 
 If you **walk**, a stand bag. If you **ride** or use a push cart, a cart bag's extra pockets and forward-facing storage make sense. See [best golf bags for men](../best-golf-bags-for-men/index.html) for both styles.
 
-If you mostly ride, a heavier [cart bag](../best-golf-bags-for-men/index.html) gives you more pockets. If you walk, pair a light bag with [comfortable golf shoes](../best-golf-shoes-for-beginners/index.html); a walking round takes around four hours ([here's why](../../how-to/how-long-does-golf-take/index.html)).
+If you mostly ride, a heavier [cart bag](../best-golf-bags-for-men/index.html) gives you more pockets. If you walk, pair a light bag with [comfortable golf shoes](../best-golf-shoes-for-beginners/index.html); a walking round takes around four hours (see [how long a round of golf takes](../../how-to/how-long-does-golf-take/index.html)).
 
 ## Pair with fewer clubs
 
-The lightest bag is the one carrying fewer clubs. Beginners rarely need all 14: [here's a smart beginner set](../../how-to/how-many-clubs-in-a-golf-bag/index.html).
+The lightest bag is the one carrying fewer clubs. Beginners rarely need all 14, as our guide to [how many clubs are in a golf bag](../../how-to/how-many-clubs-in-a-golf-bag/index.html) explains.
 
 Older golfers who walk can combine a light bag with the [best golf clubs for seniors](../best-golf-clubs-for-seniors/index.html), which are lighter too.
 """,
