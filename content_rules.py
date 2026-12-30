@@ -74,6 +74,14 @@ A [scratch golfer](../scratch-golfer/index.html) plays to a handicap of zero; se
 - **Match play**: win individual holes. Most holes won takes the match.
 - **Scramble**: a team format where everyone plays from the best shot. [Scramble rules](../golf-scramble/index.html).
 - **Skins**: each hole is worth a prize. Ties carry the prize to the next hole.
+
+## Put the words to use
+
+Once the jargon makes sense, scoring gets more fun: our guides to [what a birdie is](../what-is-a-birdie/index.html) and [what a bogey is](../what-is-a-bogey/index.html) show how each one happens on real holes.
+
+If you're still building a bag, start with the [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html) and check [how many clubs are in a golf bag](../../how-to/how-many-clubs-in-a-golf-bag/index.html) before you buy extras.
+
+The four [golf majors](../golf-majors/index.html) are where you'll hear most of these terms on TV.
 """,
  faqs=[("What does par mean in golf?","Par is the number of strokes an expert golfer is expected to need on a hole or a whole course, usually 3, 4 or 5 per hole and 70 to 72 for 18 holes."),
        ("What does fore mean in golf?","Fore is a warning shout that your ball is heading towards someone. If you hear it, cover your head and turn away."),
@@ -141,6 +149,14 @@ Most recreational golfers sit somewhere in the mid-teens to the 20s. If you're n
 > Course Handicap = Handicap Index × (Slope Rating ÷ 113) + (Course Rating − Par)
 
 The Slope Rating tells you how much harder the course plays for a bogey golfer than for a scratch golfer. 113 is the average.
+
+## Lowering your handicap
+
+Most handicap drops come from practice, not new gear.
+
+A [golf net](../../gear/best-golf-nets/index.html) at home lets you groove your swing between rounds, a [home golf simulator](../../gear/best-golf-simulator-for-home/index.html) keeps you playing through winter, and one of the [best budget launch monitors](../../gear/best-budget-launch-monitors/index.html) shows whether your swing changes are working.
+
+If your scores are creeping up with age, the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) and low-compression [golf balls for seniors](../../gear/best-golf-balls-for-seniors/index.html) can win back distance.
 """,
  faqs=[("How many rounds do you need for a golf handicap?","You need scores from 54 holes in total, made up of any combination of 9 and 18-hole rounds, to get your first Handicap Index."),
        ("What is the maximum golf handicap?","Under the World Handicap System the maximum Handicap Index is 54.0."),
@@ -186,6 +202,14 @@ Not often, and that's fine. For a golfer shooting around 100, a birdie might com
 For every other word you'll hear on the course, see our full list of [golf terms](../golf-terms/index.html).
 
 See the whole list on our [golf terms glossary](../golf-terms/index.html).
+
+## Making more birdies
+
+Birdies usually start with a good drive and a solid approach.
+
+Our [best driver for beginners](../../gear/best-driver-for-beginners/index.html) picks help with the first part, and a [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) shows your real carry distances so you choose the right club for the second.
+
+Many new golfers make their first birdie in a [golf scramble](../golf-scramble/index.html), where the team plays the best shot each time. Two under par is an [eagle in golf](../what-is-an-eagle/index.html), and it's far rarer.
 """,
  owner="Add your own first-birdie story here, and a photo of the scorecard if you have it.",
  faqs=[("What is a birdie on a par 5?","A birdie on a par 5 is a score of 4."),
@@ -246,6 +270,14 @@ For realistic targets at each stage, see [what a good golf score is](../good-gol
 ## What is a par-3 course?
 
 A par-3 course has only par-3 holes. These short courses are perfect for beginners: they're quicker, cheaper and let you practise short shots without needing a driver.
+
+## Playing to your own par
+
+Few beginners score par, so set a personal par instead, such as a bogey on every hole, and track it as your [golf handicap](../golf-handicap/index.html) develops.
+
+Forgiving irons from our [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html) list make par 3s far less scary, and cheap, durable [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) mean a lost ball on a long par 5 won't sting.
+
+Chipping into a [golf net](../../gear/best-golf-nets/index.html) at home is the fastest way to save strokes, and a [golf scramble](../golf-scramble/index.html) is a relaxed way to see a par 5 played well.
 """,
  faqs=[("What is par for 18 holes?","Most 18-hole courses have a par of 70, 71 or 72."),
        ("What does even par mean?","Even par means your score equals par, for example 72 on a par-72 course."),
@@ -292,6 +324,16 @@ Soft [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.h
 [Par](../what-is-par/index.html) · [Birdie](../what-is-a-birdie/index.html) · [What is a good golf score?](../good-golf-score/index.html)
 
 See our full list of [golf terms](../golf-terms/index.html), and what counts as a [good golf score](../good-golf-score/index.html) for bogey golfers.
+
+## Turning bogeys into pars
+
+Most bogeys come from a missed green followed by a chip and two putts.
+
+Our guide on [how to hold a golf club](../../how-to/how-to-hold-a-golf-club/index.html) fixes the grip problems behind many wild approach shots, and [how to stop topping the golf ball](../../how-to/how-to-stop-topping-the-golf-ball/index.html) covers the most common beginner miss.
+
+A [golf handicap](../golf-handicap/index.html) of around 18 means bogey golf: one over par on every hole. On the other side of par sit birdies, an [eagle in golf](../what-is-an-eagle/index.html) and the rare [albatross in golf](../what-is-an-albatross/index.html).
+
+If you walk your rounds, a [lightweight golf bag](../../gear/best-lightweight-golf-bags/index.html) keeps your legs fresh for the back nine.
 """,
  faqs=[("What is a double bogey?","A double bogey is two over par on a hole, such as a 6 on a par 4."),
        ("What is bogey golf?","Bogey golf means averaging one over par per hole, which is about 90 on a par-72 course."),
@@ -331,6 +373,14 @@ Even at [the majors](../golf-majors/index.html), eagles are rare enough to make 
 - **Play par 5s you can reach in two.** Forward tees make this realistic.
 - **Get the ball on the fairway first.** You can't go for a par 5 in two from the trees.
 - **Work on your long putts.** Eagle putts are often from 20 to 40 feet.
+
+## How eagles happen
+
+Most eagles come on par 5s, where a long drive sets up a second shot onto the green.
+
+A forgiving pick from our [best driver for beginners](../../gear/best-driver-for-beginners/index.html) guide helps more than anything, and a [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) tells you how far you really carry each club.
+
+In a [golf scramble](../golf-scramble/index.html), teams make eagles far more often, because everyone plays from the best drive. One shot worse than par is a [bogey in golf](../what-is-a-bogey/index.html).
 """,
  faqs=[("Is an eagle better than a birdie?","Yes. A birdie is one under par and an eagle is two under par."),
        ("What is an eagle on a par 4?","An eagle on a par 4 is a score of 2."),
@@ -375,6 +425,14 @@ Yes: a **condor**, four under par on one hole. That means a hole-in-one on a par
 | [Eagle](../what-is-an-eagle/index.html) | 2 |
 | Albatross / double eagle | 3 |
 | Condor | 4 |
+
+## Chasing the rarest score
+
+An albatross needs a long, accurate drive and a near-perfect second shot, so it's mostly a pro's score.
+
+For the rest of us, a realistic goal is a [good golf score](../good-golf-score/index.html) for your level, and even a [scratch golfer](../scratch-golfer/index.html) may never make one.
+
+Practising full swings into a [golf net](../../gear/best-golf-nets/index.html) builds the speed you'd need, and a [home golf simulator](../../gear/best-golf-simulator-for-home/index.html) lets you try famous par 5s without leaving the house.
 """,
  faqs=[("Is an albatross the same as a double eagle?","Yes. Both mean three under par on one hole."),
        ("Can you get an albatross on a par 3?","No. Three under par on a par 3 would be a score of zero."),
@@ -413,6 +471,14 @@ A golfer better than scratch has a **plus handicap**, written like +2. In a hand
 ## How long does it take to become scratch?
 
 For most adults, it never happens, and that's fine. Players who do get there typically practise several times a week for many years. If you're new, more useful goals are breaking 100, then 90 and then 80. See [what a good golf score is](../good-golf-score/index.html) for realistic milestones.
+
+## Practice on the road to scratch
+
+Scratch golfers practise far more than they play. A [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) and a [home golf simulator](../../gear/best-golf-simulator-for-home/index.html) let you work on distances every week, whatever the weather.
+
+Most low handicappers play a premium ball, but until you're in single figures, [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) cost less and do the job.
+
+Count your [birdies in golf](../what-is-a-birdie/index.html) as well as your total, and don't expect an [albatross in golf](../what-is-an-albatross/index.html): even scratch players rarely see one.
 """,
  faqs=[("What does scratch golfer mean?","It means a golfer with a handicap of zero, who can shoot par on a rated course."),
        ("What score does a scratch golfer shoot?","Usually around par, in the low to mid 70s on a typical course."),
@@ -473,6 +539,14 @@ Scrambles also move quickly, which helps with [pace of play](../../how-to/how-lo
 - **Play quickly.** Ready golf keeps the event moving.
 
 Team handicaps keep scrambles fair, so even a mixed group of beginners and a [scratch golfer](../scratch-golfer/index.html) can compete.
+
+## Getting ready for a scramble
+
+Bring a legal set (our guide to [how many clubs are in a golf bag](../../how-to/how-many-clubs-in-a-golf-bag/index.html) explains the limit) and a dozen [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html), because you'll hit plenty.
+
+Event days are long, so comfortable [golf shoes for beginners](../../gear/best-golf-shoes-for-beginners/index.html) matter, and if carts are provided, a cart bag from our [best golf bags for men](../../gear/best-golf-bags-for-men/index.html) list keeps everything to hand. On foot, a [lightweight golf bag](../../gear/best-lightweight-golf-bags/index.html) is easier.
+
+Because the team always plays its best shot, a [birdie in golf](../what-is-a-birdie/index.html) is far more common in a scramble.
 """,
  faqs=[("What is a scramble in golf?","A team format where everyone hits, the team picks the best shot and all players play from that spot until the ball is holed."),
        ("How many people are on a golf scramble team?","Usually four, although two and three-person scrambles are also common."),
@@ -523,6 +597,16 @@ Senior professionals often switch to softer shafts and more lofted clubs, the sa
 Watching majors is one of the best free golf lessons there is. Notice how pros pick conservative targets, take their time over putts and recover calmly from bad shots. Those habits work at every level.
 
 Watching the majors is a great way to learn the [golf terms](../golf-terms/index.html) you'll hear on the course, from a [birdie](../what-is-a-birdie/index.html) to the rare [albatross](../what-is-an-albatross/index.html). Tour players also follow a strict [dress code](../../how-to/what-to-wear-golfing/index.html), which is a good guide for what to wear at your own club.
+
+## Play like the pros, at your level
+
+Tour players carry the full 14 clubs, but beginners need fewer; see [how many clubs are in a golf bag](../../how-to/how-many-clubs-in-a-golf-bag/index.html).
+
+The pros' equipment is built for very fast swings, so most amateurs do better with the [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html).
+
+Tour staff bags are heavy too; for weekend golf, the [best golf bags for men](../../gear/best-golf-bags-for-men/index.html) are lighter and cheaper, and a [lightweight golf bag](../../gear/best-lightweight-golf-bags/index.html) is easier still if you walk.
+
+Watch how the pros reach a par 5 in two for an [eagle in golf](../what-is-an-eagle/index.html).
 """,
  faqs=[("What month is the Masters?","The Masters is played every April at Augusta National Golf Club in Georgia."),
        ("Which is the oldest golf major?","The Open Championship, first played in 1860."),
@@ -578,6 +662,12 @@ The right equipment helps too: a [forgiving beginner set](../../gear/best-golf-c
 ## Track your progress with a handicap
 
 Once you're posting scores, a [handicap](../golf-handicap/index.html) tells you how you're improving round to round.
+
+## Lowering your score
+
+The quickest wins are the basics: [how to hold a golf club](../../how-to/how-to-hold-a-golf-club/index.html) and [how to stop topping the golf ball](../../how-to/how-to-stop-topping-the-golf-ball/index.html) fix the shots that cost beginners the most.
+
+If your swing is slowing down, low-compression [golf balls for seniors](../../gear/best-golf-balls-for-seniors/index.html) add distance and the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) do the same for your irons. Between rounds, practise with a [golf net](../../gear/best-golf-nets/index.html) or a [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) at home.
 """,
  faqs=[("What is a good golf score for 18 holes?","For an average golfer, anything under 90 is a good score. Under 100 is a strong milestone for beginners."),
        ("What is the average golf score?","Many sources put the average recreational golfer at around 90 to 100 strokes on a par-72 course."),

@@ -444,18 +444,20 @@ if not _ok: _problems.append("home page has no square favicon of at least 48x48p
 if not os.path.exists(f"{OUT}/favicon.ico"): _problems.append("missing /favicon.ico")
 if _problems:
     print("LAUNCH-READINESS SCAN FAILED, do not publish:\n" + "\n".join(_problems[:50])); _sys.exit(1)
-# Hard floor (blocks publishing): 5 / 8. Target for the site's size (skill table, 8 / 15 at 30+ pages)
-# is reported every build so new guides close the gap; it blocks once every page meets it.
-_inc, _out, _link_problems = linking.audit(PAGES, 5, 8)
+# Minimums grow with the site (skill table: 5 / 8 up to 30 pages, 8 / 15 at 30-100, 10 / 20 beyond).
+# Every page must meet them or the build stops publishing. The only exceptions are the two guides
+# that were already written and scheduled on 30 Dec 2026 (Owner: "leave these next two posts");
+# they must still meet the 5 / 8 floor. Every guide after them must meet the full minimum: when a
+# new guide goes live, add genuine in-text links to it from enough existing pages in the same push.
+LINK_EXEMPT = {"how-to-practice-golf-at-home", "golf-etiquette-for-beginners"}
+_tin, _tmoney = linking.minimums(len(PAGES))
+_inc, _out, _all_problems = linking.audit(PAGES)
+_, _, _floor_problems = linking.audit(PAGES, 5, 8)
+_link_problems = [x for x in _all_problems if not any(f"/{s}/" in x for s in LINK_EXEMPT)] + \
+                 [x for x in _floor_problems if any(f"/{s}/" in x for s in LINK_EXEMPT)]
 if _link_problems:
-    print("INTERNAL LINK AUDIT FAILED (minimum in-text links per page):")
+    print(f"INTERNAL LINK AUDIT FAILED (minimum in-text links per page for a {len(PAGES)}-page site: {_tin} / money {_tmoney}):")
     for _x in _link_problems: print("  -", _x)
     _sys.exit(1)
-_tin, _tmoney = linking.minimums(len(PAGES))
-_, _, _gaps = linking.audit(PAGES)
-print(f"internal link audit: clean ({_AUTO_LINKS} first-mention links added; floor 5 / money 8)")
-if _gaps:
-    print(f"internal link TARGET for a {len(PAGES)}-page site ({_tin} / money {_tmoney}): {len(_gaps)} pages short. "
-          "Each new guide links to the pages furthest short first:")
-    for _x in _gaps: print("  -", _x)
+print(f"internal link audit: clean ({_AUTO_LINKS} first-mention links added; every page has in-text links from >= {_tin} pages, money pages >= {_tmoney})")
 print("launch-readiness scan: clean")

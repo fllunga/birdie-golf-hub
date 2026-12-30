@@ -77,6 +77,12 @@ Not sure what counts as progress? See [what a good golf score is](../../rules/go
 | Rounds | Twilight and off-peak rates, municipal and par-3 courses |
 
 A [cart bag or stand bag](../../gear/best-golf-bags-for-men/index.html) usually comes with a complete set, so you may not need to buy one separately.
+
+## Starting later in life
+
+If you're taking up golf in your fifties or later, the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) and low-compression [golf balls for seniors](../../gear/best-golf-balls-for-seniors/index.html) make the game easier from day one.
+
+Once you're practising regularly, a [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) is a useful first gadget: it shows how far each club really goes.
 """,
  owner="Add a short paragraph on how you started playing and the one thing you wish you'd known sooner.",
  faqs=[("Can I teach myself golf?","You can, but a few lessons early on fix grip and setup problems that are hard to spot yourself."),
@@ -129,6 +135,16 @@ Twilight rounds (late afternoon) and weekday mid-mornings are usually quieter. M
 Play 9 holes, or try a par-3 course. Both are ideal for beginners. Our [beginner's guide to starting golf](../how-to-start-playing-golf/index.html) covers where to begin.
 
 You can also practise at home: a [golf net](../../gear/best-golf-nets/index.html) or a [golf simulator for home](../../gear/best-golf-simulator-for-home/index.html) lets you hit balls in 20 minutes without travelling to the course.
+
+## Saving time on the course
+
+Good pace starts before you tee off.
+
+Carry only the clubs you need ([how many clubs are in a golf bag](../how-many-clubs-in-a-golf-bag/index.html) has a beginner set), keep spare [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) in your pocket, and check [what to wear golfing](../what-to-wear-golfing/index.html) the night before.
+
+Walking? Comfortable [golf shoes for beginners](../../gear/best-golf-shoes-for-beginners/index.html) and a [lightweight golf bag](../../gear/best-lightweight-golf-bags/index.html) keep you moving; riding, a cart bag from our [best golf bags for men](../../gear/best-golf-bags-for-men/index.html) list keeps everything within reach.
+
+A [golf handicap](../../rules/golf-handicap/index.html) also helps, because it lets mixed-ability groups play together without holding anyone up.
 """,
  faqs=[("How long does 18 holes of golf take?","About 4 to 4.5 hours for a group of four."),
        ("How long does 9 holes of golf take?","About 2 to 2.25 hours for a group of four, and less for smaller groups."),
@@ -192,6 +208,12 @@ Yes. A club damaged during the round still counts towards your 14. Under the cur
 Most bags have 4 to 14 dividers. A common layout: woods and driver in the top section, irons in the middle in number order, wedges and putter at the front. This makes it easy to see quickly if a club is missing.
 
 A bag with a 14-way divider makes this easy; see our picks of the [best golf bags](../../gear/best-golf-bags-for-men/index.html) for cart and stand bag options.
+
+## Filling the rest of the bag
+
+Beyond the clubs, every bag needs balls: see our [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) picks, or [golf balls for seniors](../../gear/best-golf-balls-for-seniors/index.html) if your swing is slower. If you're unsure what a club is called, our [golf terms glossary](../../rules/golf-terms/index.html) lists them all.
+
+Hit each new club into a [golf net](../../gear/best-golf-nets/index.html) a few times before you take it on the course.
 """,
  faqs=[("What is the maximum number of clubs in a golf bag?","14. That limit comes from Rule 4.1b of the Rules of Golf."),
        ("Is there a minimum number of golf clubs?","No. You can play with as few clubs as you like."),
@@ -248,6 +270,12 @@ You can practise your grip at home in front of a mirror, and once it feels natur
 Putting grips are usually held more in the palms to keep the wrists quiet. Common styles include the reverse overlap and left-hand low.
 
 Once your grip is set, move on to [how to swing a golf club](../how-to-swing-a-golf-club/index.html).
+
+## Grip and gear
+
+A good grip is easier with clubs that suit you. The [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html) come with standard grips that fit most hands, while the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) often have softer, thicker grips for stiff fingers.
+
+The same grip works for every club, including the driver; our [best driver for beginners](../../gear/best-driver-for-beginners/index.html) guide covers shafts that suit slower swings.
 """,
  faqs=[("Which grip is best for beginners?","Start with the grip that feels most secure. Many beginners like the interlocking or ten-finger grip."),
        ("How tight should you hold a golf club?","Lightly. Most coaches suggest around 4 or 5 on a scale of 1 to 10."),
@@ -311,6 +339,12 @@ The right gear helps as you learn: a [forgiving beginner set](../../gear/best-go
 A backyard net and a hitting mat let you groove your swing between range sessions. See our guide to [the best golf nets](../../gear/best-golf-nets/index.html).
 
 When you want feedback on every swing, add a [launch monitor](../../gear/best-budget-launch-monitors/index.html) to turn your net into a [golf simulator for home](../../gear/best-golf-simulator-for-home/index.html). Our guide to the [best golf nets](../../gear/best-golf-nets/index.html) covers the net side.
+
+## Taking your swing to the course
+
+Your first rounds will be about bogeys, not birdies, so our guide to [what a good golf score is](../../rules/good-golf-score/index.html) sets realistic targets. A [golf scramble](../../rules/golf-scramble/index.html) is a relaxed way to try your new swing with friends.
+
+Many women swing slower than men, so the [best golf clubs for women](../../gear/best-golf-clubs-for-women/index.html) use lighter shafts to match. And if a coach uses words you don't know, keep our [golf terms glossary](../../rules/golf-terms/index.html) handy.
 """,
  faqs=[("What is the easiest golf club to swing?","For most beginners, a 7-iron or a hybrid. Shorter clubs are easier to control than a driver."),
        ("Should I swing hard?","No. A smooth swing at about 80% effort usually produces better contact and more distance than swinging flat out."),
@@ -373,6 +407,14 @@ Equipment won't cure a slice on its own, but [low-compression golf balls](../../
 Slice fixes take hundreds of swings to stick. A [backyard net](../../gear/best-golf-nets/index.html) or a [launch monitor](../../gear/best-budget-launch-monitors/index.html) that shows face and path data speeds that up.
 
 A [golf net](../../gear/best-golf-nets/index.html) and a [launch monitor](../../gear/best-budget-launch-monitors/index.html) let you check your club path at home, and a full [home golf simulator](../../gear/best-golf-simulator-for-home/index.html) shows each slice on a virtual fairway.
+
+## After the fix
+
+A slice can cost two or three shots a round, so fixing it can bring your [golf handicap](../../rules/golf-handicap/index.html) down quickly.
+
+Lighter, more flexible shafts, like those in the [best golf clubs for seniors](../../gear/best-golf-clubs-for-seniors/index.html) and the [best golf clubs for women](../../gear/best-golf-clubs-for-women/index.html), also help the clubface close in time.
+
+Stable footing matters too: [golf shoes for beginners](../../gear/best-golf-shoes-for-beginners/index.html) with good grip keep your lower body quiet through the swing.
 """,
  faqs=[("Why do I slice my driver but not my irons?","The driver has less loft and a longer shaft, so an open face creates more sidespin and the curve shows up more."),
        ("Can a golf grip fix a slice?","Often, yes. Turning to a stronger grip is the most common first fix."),
@@ -432,6 +474,12 @@ Dress codes are only one part of fitting in; our guide to [golf etiquette for be
 A [lightweight stand bag](../../gear/best-lightweight-golf-bags/index.html) with a waterproof pocket for layers makes walking rounds much easier.
 
 If you're still choosing one, compare [cart bags and stand bags](../../gear/best-golf-bags-for-men/index.html) before your first round, and see our step-by-step guide on [how to start playing golf](../how-to-start-playing-golf/index.html).
+
+## The rest of your kit
+
+Clothes are only part of it. Our guides to [how many clubs are in a golf bag](../how-many-clubs-in-a-golf-bag/index.html) and the [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html) cover what to carry, and our [golf balls for beginners](../../gear/best-golf-balls-for-beginners/index.html) picks cover what to hit.
+
+Many clubs relax the dress code for a [golf scramble](../../rules/golf-scramble/index.html) or charity day, but check with the organiser first.
 """,
  faqs=[("Can you wear jeans to play golf?","Most courses don't allow denim. Chinos or golf trousers are the safe choice."),
        ("Do I need golf shoes?","Not to start. Many public courses allow clean trainers, but golf shoes give better grip on wet grass and slopes."),
@@ -521,6 +569,14 @@ Woods are a little different, because you sweep them rather than hit down.
 Still hitting topped shots after a few range sessions? Book one golf lesson. A coach can spot whether it's posture, weight or ball position in a few swings, and help you correct it faster than guessing.
 
 Many of the same habits cause slices too, so [how to fix a slice](../how-to-fix-a-slice/index.html) is worth reading next. For the full swing from setup to finish, start with our guide on [how to swing a golf club](../how-to-swing-a-golf-club/index.html).
+
+## Practise the fix at home
+
+Topping is a habit, and habits change with repetition.
+
+Hit soft shots into a [golf net](../../gear/best-golf-nets/index.html) in the garden, or use a [home golf simulator](../../gear/best-golf-simulator-for-home/index.html) or [budget launch monitor](../../gear/best-budget-launch-monitors/index.html) to check your launch angle and see whether the ball is really getting airborne.
+
+Clubs with wide soles and low weighting, like the [best golf clubs for beginners](../../gear/best-golf-clubs-for-beginners/index.html), also make it harder to catch the top of the ball.
 """,
  faqs=[("Why do I keep topping the golf ball?","Usually because you stand up during the downswing, try to lift the ball into the air, or leave your weight on your back foot. All three raise the bottom of your swing above the ball."),
        ("Should I keep my head down to stop topping?","Keep your eyes on the ball until it's gone, but don't force your chin into your chest. What matters more is keeping your chest over the ball and your posture steady."),
